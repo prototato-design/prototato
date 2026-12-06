@@ -18,7 +18,7 @@ export function checkCssFile(file: string, text: string, contract: ContractView)
         path: "",
         ...(err.line ? { line: err.line } : {}),
         ...(err.column ? { column: err.column } : {}),
-        message: `This stylesheet has a typo Cogitato can't read past (${err.reason ?? "invalid CSS"}).`,
+        message: `This stylesheet has a typo Prototato can't read past (${err.reason ?? "invalid CSS"}).`,
       },
     ];
   }

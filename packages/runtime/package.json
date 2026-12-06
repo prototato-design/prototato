@@ -1,15 +1,15 @@
 {
-  "name": "@cogitato/runtime",
+  "name": "@prototato/runtime",
   "version": "0.2.0",
-  "description": "What every Cogitato prototype runs on: screen and flow registration, fixtures, frame mode, dev chrome, the /__kit preview and the Vite plugin",
+  "description": "What every Prototato prototype runs on: screen and flow registration, fixtures, frame mode, dev chrome, the /__kit preview and the Vite plugin",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cogitato/cogitato.git",
+    "url": "git+https://github.com/prototato-design/prototato.git",
     "directory": "packages/runtime"
   },
-  "homepage": "https://github.com/cogitato/cogitato/tree/main/packages/runtime#readme",
-  "bugs": "https://github.com/cogitato/cogitato/issues",
+  "homepage": "https://github.com/prototato-design/prototato/tree/main/packages/runtime#readme",
+  "bugs": "https://github.com/prototato-design/prototato/issues",
   "engines": {
     "node": ">=22"
   },
@@ -39,8 +39,8 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@cogitato/canvas": "workspace:*",
-    "@cogitato/contract": "workspace:*"
+    "@prototato/canvas": "workspace:*",
+    "@prototato/contract": "workspace:*"
   },
   "peerDependencies": {
     "react": "^18.3.0",

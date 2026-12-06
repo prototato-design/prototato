@@ -117,7 +117,7 @@ export function checkTsxFile(sf: ts.SourceFile, ctx: TsxContext): { issues: Issu
         issues.push(issueAt("code-invalid-kit-id", sf, expr, `This element id doesn't start with "${prefix}.", the ${owner!.title} screen's id. Element ids start with their screen's id.`));
       } else if (!expr || !ts.isTemplateExpression(expr)) {
         issues.push(
-          issueAt("code-kit-id-unchecked", sf, idAttr, `This data-kit-id is computed, so Cogitato can't check it. Prefer plain text, like data-kit-id="${example}".`, {
+          issueAt("code-kit-id-unchecked", sf, idAttr, `This data-kit-id is computed, so Prototato can't check it. Prefer plain text, like data-kit-id="${example}".`, {
             severity: "warning",
           }),
         );

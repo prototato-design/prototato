@@ -1,6 +1,6 @@
-# @cogitato/kit-mcp
+# @prototato/kit-mcp
 
-The kit MCP server ([05-kit-mcp.md](../../docs/architecture/components/05-kit-mcp.md)). It gives Claude Code structured access to a prototype's design contract and its scaffolding actions. It's a thin layer over `@cogitato/kit-cli`: every tool calls a kit-cli function.
+The kit MCP server ([05-kit-mcp.md](../../docs/architecture/components/05-kit-mcp.md)). It gives Claude Code structured access to a prototype's design contract and its scaffolding actions. It's a thin layer over `@prototato/kit-cli`: every tool calls a kit-cli function.
 
 | Tool | What it does |
 |---|---|
@@ -18,7 +18,7 @@ The kit MCP server ([05-kit-mcp.md](../../docs/architecture/components/05-kit-mc
 Tool errors (an id that's taken, a component that isn't in the kit) come back as plain sentences Claude can relay.
 
 ## Running it
-The Cogitato plugin starts it from the prototype's own `node_modules`, so it matches the kit version the prototype pins ([ADR 010](../../docs/decisions/010-plugin-runs-project-kit.md)). By hand: `kit-mcp` over stdio in a prototype folder. It finds the prototype from `KIT_PROJECT`, then `CLAUDE_PROJECT_DIR`, then the working directory.
+The Prototato plugin starts it from the prototype's own `node_modules`, so it matches the kit version the prototype pins ([ADR 010](../../docs/decisions/010-plugin-runs-project-kit.md)). By hand: `kit-mcp` over stdio in a prototype folder. It finds the prototype from `KIT_PROJECT`, then `CLAUDE_PROJECT_DIR`, then the working directory.
 
 ## Tests
 - `test/server.test.ts` drives every tool through an in-memory MCP client on a copy of the template.

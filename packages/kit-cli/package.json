@@ -1,15 +1,15 @@
 {
-  "name": "@cogitato/kit-cli",
+  "name": "@prototato/kit-cli",
   "version": "0.2.0",
   "description": "The `kit` command: validate prototypes against their design contract, export flows, preview the kit, check machine health",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cogitato/cogitato.git",
+    "url": "git+https://github.com/prototato-design/prototato.git",
     "directory": "packages/kit-cli"
   },
-  "homepage": "https://github.com/cogitato/cogitato/tree/main/packages/kit-cli#readme",
-  "bugs": "https://github.com/cogitato/cogitato/issues",
+  "homepage": "https://github.com/prototato-design/prototato/tree/main/packages/kit-cli#readme",
+  "bugs": "https://github.com/prototato-design/prototato/issues",
   "engines": {
     "node": ">=22"
   },
@@ -39,7 +39,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@cogitato/contract": "workspace:*",
+    "@prototato/contract": "workspace:*",
     "mri": "^1.2.0",
     "postcss": "^8.4.49",
     "typescript": "^5.7.2"

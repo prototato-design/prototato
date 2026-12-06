@@ -1,5 +1,5 @@
 {
-  "$schema": "../../../node_modules/@cogitato/contract/schema/component.schema.json",
+  "$schema": "../../../node_modules/@prototato/contract/schema/component.schema.json",
   "name": "Input",
   "description": "Single-line text field with a label, hint and error message.",
   "source": "production",

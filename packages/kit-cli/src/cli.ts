@@ -1,6 +1,6 @@
 import { spawnSync } from "node:child_process";
 import mri from "mri";
-import { toReport } from "@cogitato/contract";
+import { toReport } from "@prototato/contract";
 import { doctor, formatDoctor } from "./doctor.js";
 import { exportFlows } from "./export-flows.js";
 import { KitError } from "./errors.js";
@@ -17,7 +17,7 @@ import { FRAME_STATUSES, setStatus, statusLabel } from "./status.js";
 import { sortIssues, validate } from "./validate.js";
 import { createPrototype, validateKit, validateWorkspace, workspaceSuccess } from "./workspace.js";
 
-const HELP = `kit: Cogitato's prototype tools
+const HELP = `kit: Prototato's prototype tools
 
   kit validate [--contract] [--files <file>...] [--json]
       Check the prototype against its design contract.
@@ -54,7 +54,7 @@ Commands that work on one prototype take --prototype <name> when you're at the w
   kit save [--message <m>]
       Save a version: commit on a design branch, and share it if there's a remote.
   kit hook <post-edit|session-start>
-      Claude Code hook (reads the hook's JSON on stdin). Used by the Cogitato plugin.
+      Claude Code hook (reads the hook's JSON on stdin). Used by the Prototato plugin.
 
 Steps are "{screen id}.{state}", like "checkout.payment.card-declined". Every command takes --json.
 
@@ -66,7 +66,7 @@ const out = (text: string) => {
 
 function workspace(): Workspace {
   const ws = findWorkspace();
-  if (!ws) throw new UsageError("This folder isn't a Cogitato workspace: there's no design/contract folder here or above it.");
+  if (!ws) throw new UsageError("This folder isn't a Prototato workspace: there's no design/contract folder here or above it.");
   return ws;
 }
 

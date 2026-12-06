@@ -21,13 +21,13 @@ afterEach(() => {
 });
 
 describe("the bundled template", () => {
-  it("pins every Cogitato package to this release and carries none of our metadata", () => {
+  it("pins every Prototato package to this release and carries none of our metadata", () => {
     const rootPkg = JSON.parse(readFileSync(join(templateDir, "package.json"), "utf8")) as Record<string, Record<string, string>>;
     const protoPkg = JSON.parse(readFileSync(join(templateDir, "prototypes/checkout/package.json"), "utf8")) as Record<string, Record<string, string>>;
     const all = { ...rootPkg.dependencies, ...rootPkg.devDependencies, ...protoPkg.dependencies, ...protoPkg.devDependencies };
     expect(Object.values(all).some((r) => r.startsWith("workspace:"))).toBe(false);
-    expect(all["@cogitato/runtime"]).toBe(`^${version}`);
-    expect(all["@cogitato/kit-cli"]).toBe(`^${version}`);
+    expect(all["@prototato/runtime"]).toBe(`^${version}`);
+    expect(all["@prototato/kit-cli"]).toBe(`^${version}`);
     expect(rootPkg).not.toHaveProperty("license");
     expect(protoPkg).not.toHaveProperty("license");
     expect(existsSync(join(templateDir, "node_modules"))).toBe(false);
@@ -40,7 +40,7 @@ describe("the bundled template", () => {
 
 describe("createWorkspace", () => {
   it("creates a workspace named after the folder, with its .gitignore back", () => {
-    tmp = mkdtempSync(join(tmpdir(), "create-cogitato-"));
+    tmp = mkdtempSync(join(tmpdir(), "create-prototato-"));
     const r = createWorkspace({ target: join(tmp, "Checkout Ideas"), install: false, git: false });
     expect(r).toMatchObject({ name: "checkout-ideas", installed: false, git: "skipped" });
     for (const f of [".gitignore", ".claude/settings.json", "design/contract/tokens.json", "kit", "prototypes/checkout/src/flows.ts", "CLAUDE.md"]) {
@@ -50,7 +50,7 @@ describe("createWorkspace", () => {
   });
 
   it("creates a workspace with the checkout prototype, pinned and ready for pnpm", () => {
-    tmp = mkdtempSync(join(tmpdir(), "create-cogitato-"));
+    tmp = mkdtempSync(join(tmpdir(), "create-prototato-"));
     const r = createWorkspace({ target: join(tmp, "acme-design"), install: false, git: false, templateDir });
     expect(r.prototypes).toEqual(["checkout"]);
     expect(existsSync(join(r.dir, "pnpm-workspace.yaml"))).toBe(true);
@@ -73,7 +73,7 @@ describe("createWorkspace", () => {
     vi.stubEnv("GIT_CONFIG_COUNT", "1");
     vi.stubEnv("GIT_CONFIG_KEY_0", "init.defaultBranch");
     vi.stubEnv("GIT_CONFIG_VALUE_0", "master");
-    tmp = mkdtempSync(join(tmpdir(), "create-cogitato-"));
+    tmp = mkdtempSync(join(tmpdir(), "create-prototato-"));
     const r = createWorkspace({ target: join(tmp, "p"), install: false });
     expect(r.git).toBe("committed");
     expect(existsSync(join(r.dir, ".git"))).toBe(true);
@@ -81,7 +81,7 @@ describe("createWorkspace", () => {
   });
 
   it("refuses a folder that already has files", () => {
-    tmp = mkdtempSync(join(tmpdir(), "create-cogitato-"));
+    tmp = mkdtempSync(join(tmpdir(), "create-prototato-"));
     writeFileSync(join(tmp!, "notes.txt"), "mine");
     expect(() => createWorkspace({ target: tmp!, install: false, git: false })).toThrow(CreateError);
   });

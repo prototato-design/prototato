@@ -60,7 +60,7 @@ export function applyOps(root: string, ops: BadCase["ops"]): void {
 
 /** Copies the reference project to a temp folder and returns its design/ path. */
 export function copyReference(): string {
-  const dir = join(mkdtempSync(join(tmpdir(), "cogitato-")), "design");
+  const dir = join(mkdtempSync(join(tmpdir(), "prototato-")), "design");
   cpSync(referenceDir, dir, { recursive: true });
   return dir;
 }

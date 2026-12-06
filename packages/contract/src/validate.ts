@@ -39,8 +39,8 @@ const warning = (code: string, file: string, path: string, message: string): Iss
 const isVersioned = (format: FormatName): format is VersionedFormat => format in SCHEMA_VERSIONS;
 
 /**
- * Checks schemaVersion before the schema runs, so a file from a newer Cogitato gets
- * "update Cogitato" instead of a pile of schema errors.
+ * Checks schemaVersion before the schema runs, so a file from a newer Prototato gets
+ * "update Prototato" instead of a pile of schema errors.
  * Returns an issue when the file can't be validated by this version.
  */
 function checkVersion(format: VersionedFormat, data: unknown, file: string): Issue | undefined {
@@ -52,7 +52,7 @@ function checkVersion(format: VersionedFormat, data: unknown, file: string): Iss
       "schema-version-too-new",
       file,
       "/schemaVersion",
-      `${file} was made with a newer version of Cogitato (format version ${version}). This version understands up to format version ${supported}. Update Cogitato, then try again.`,
+      `${file} was made with a newer version of Prototato (format version ${version}). This version understands up to format version ${supported}. Update Prototato, then try again.`,
     );
   }
   if (version < supported) {

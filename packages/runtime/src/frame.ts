@@ -1,7 +1,7 @@
 // Frame mode (?kit-frame=1): the prototype is shown inside a canvas iframe.
 // The bridge is outbound only. Messages carry element positions, ids and state names only, so
 // they're posted with targetOrigin "*"; the canvas accepts them only from its own frames (ADR 012).
-import { FRAME_PARAM, type FrameMessage, type KitRect } from "@cogitato/contract/browser";
+import { FRAME_PARAM, type FrameMessage, type KitRect } from "@prototato/contract/browser";
 
 export { FRAME_PARAM, type FrameMessage, type KitRect };
 

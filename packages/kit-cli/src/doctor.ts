@@ -1,6 +1,6 @@
 import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
-import { validateProject } from "@cogitato/contract";
+import { validateProject } from "@prototato/contract";
 import { buildManifest, readFlowsJson, sameManifest } from "./flows.js";
 import { LAYOUT, WORKSPACE_LAYOUT, sourceFiles, type Project } from "./project.js";
 import { readRegistry } from "./registry.js";
@@ -54,7 +54,7 @@ export async function machineChecks(opts: DoctorOptions = {}): Promise<DoctorChe
   add(
     "node",
     major >= 22 ? "ok" : "problem",
-    major >= 22 ? `Node ${process.versions.node} is installed.` : `Node ${process.versions.node} is too old. Cogitato needs Node 22 or newer.`,
+    major >= 22 ? `Node ${process.versions.node} is installed.` : `Node ${process.versions.node} is too old. Prototato needs Node 22 or newer.`,
   );
 
   if (!opts.offline) {
@@ -83,8 +83,8 @@ export function prototypeChecks(project: Project): DoctorCheck[] {
   const { checks, add } = collector();
 
   const installed =
-    ["@cogitato/contract", "@cogitato/kit-mcp"].every((p) => existsSync(project.workspace.abs(`node_modules/${p}/package.json`))) &&
-    existsSync(project.abs("node_modules/@cogitato/runtime/package.json"));
+    ["@prototato/contract", "@prototato/kit-mcp"].every((p) => existsSync(project.workspace.abs(`node_modules/${p}/package.json`))) &&
+    existsSync(project.abs("node_modules/@prototato/runtime/package.json"));
   add(
     "dependencies",
     installed ? "ok" : "problem",

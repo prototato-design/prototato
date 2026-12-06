@@ -1,5 +1,5 @@
 {
-  "$schema": "../../../node_modules/@cogitato/contract/schema/component.schema.json",
+  "$schema": "../../../node_modules/@prototato/contract/schema/component.schema.json",
   "name": "Button",
   "description": "Triggers an action. Use primary for the main action on a view.",
   "source": "production",

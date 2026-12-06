@@ -3,7 +3,7 @@
 **Location:** `templates/workspace-react`  ·  **Phase:** 1
 
 ## Responsibility
-The design workspace designers actually build in. `npm create cogitato` makes a workspace with one prototype in `prototypes/checkout/`; `kit new-prototype <name>` (or asking Claude) adds more.
+The design workspace designers actually build in. `npm create prototato` makes a workspace with one prototype in `prototypes/checkout/`; `kit new-prototype <name>` (or asking Claude) adds more.
 
 ## Contents
 - A shared root `kit/` of coded kit components (imported as `@/kit/...`) and `design/contract/`, used by every prototype
@@ -12,7 +12,7 @@ The design workspace designers actually build in. `npm create cogitato` makes a 
 - **Fixture system:** each screen registers named fixtures (mock data + initial UI state). `?fixture=name` loads one.
 - **Frame mode:** `?kit-frame=1` hides dev chrome and enables the annotation bridge (postMessage to the canvas: element rects for `data-kit-id`, hover/click selection)
 - Mock data layer (no real backend)
-- Plugin settings committed so the Cogitato plugin auto-enables when the repo is opened in Claude Code
+- Plugin settings committed so the Prototato plugin auto-enables when the repo is opened in Claude Code
 - `CLAUDE.md` pointing at the contract and rules
 
 ## Fixture registration (sketch)

@@ -1,5 +1,5 @@
 import { readFileSync } from "node:fs";
-import { validateProject, type ValidationResult } from "@cogitato/contract";
+import { validateProject, type ValidationResult } from "@prototato/contract";
 import { buildManifest, staleIssue } from "./flows.js";
 import type { Issue } from "./issue.js";
 import { LAYOUT, WORKSPACE_LAYOUT, isScreenFile, readContract, sourceFiles, type Project } from "./project.js";

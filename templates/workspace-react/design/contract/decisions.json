@@ -1,5 +1,5 @@
 {
-  "$schema": "../../node_modules/@cogitato/contract/schema/decisions.schema.json",
+  "$schema": "../../node_modules/@prototato/contract/schema/decisions.schema.json",
   "decisions": [
     {
       "id": "dec_brand-blue-600",

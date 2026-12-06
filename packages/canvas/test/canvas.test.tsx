@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { cleanup, render, screen, waitFor } from "@testing-library/react";
 import { ReactFlowProvider, type NodeProps } from "@xyflow/react";
 import { afterEach, beforeAll, describe, expect, it, vi } from "vitest";
-import type { FlowManifest } from "@cogitato/contract/browser";
+import type { FlowManifest } from "@prototato/contract/browser";
 import { Canvas, FrameCard, frameUrl, layoutFlows, touchLive, visibleFrames, type FrameCardData, type FrameCardNode } from "../src/index.js";
 
 // vitest runs from the package folder.

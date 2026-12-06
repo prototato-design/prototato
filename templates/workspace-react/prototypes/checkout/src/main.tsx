@@ -1,7 +1,7 @@
 import "virtual:kit/tokens.css";
 import "./styles/global.css";
 import kit from "virtual:kit/kit";
-import { mountPrototype, type ScreenDefinition } from "@cogitato/runtime";
+import { mountPrototype, type ScreenDefinition } from "@prototato/runtime";
 
 // Every src/screens/**/screen.tsx registers one screen with defineScreen.
 const screens = Object.values(

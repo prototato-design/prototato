@@ -62,7 +62,7 @@ jobs:
       # Snapshots need a pending changeset. One package is enough: the fixed group moves them all.
       - name: Add a throwaway changeset
         run: |
-          printf -- '---\n"@cogitato/contract": patch\n---\n\nCanary snapshot.\n' > .changeset/canary-snapshot.md
+          printf -- '---\n"@prototato/contract": patch\n---\n\nCanary snapshot.\n' > .changeset/canary-snapshot.md
       - run: pnpm changeset version --snapshot canary
       - run: pnpm build
       - run: pnpm release:stage --tag canary

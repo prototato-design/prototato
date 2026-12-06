@@ -1,6 +1,6 @@
-# @cogitato/contract
+# @prototato/contract
 
-JSON Schemas, generated TypeScript types, and validators for every Cogitato shared format ([interfaces.md](../../docs/architecture/interfaces.md)).
+JSON Schemas, generated TypeScript types, and validators for every Prototato shared format ([interfaces.md](../../docs/architecture/interfaces.md)).
 
 | Format | File in a prototype repo | Schema |
 |---|---|---|
@@ -15,7 +15,7 @@ JSON Schemas, generated TypeScript types, and validators for every Cogitato shar
 
 ## Use
 ```ts
-import { validateProject, type FlowManifest } from "@cogitato/contract";
+import { validateProject, type FlowManifest } from "@prototato/contract";
 
 const { ok, issues } = validateProject("path/to/prototype/design");
 for (const i of issues) console.log(`${i.file}: ${i.message}`);

@@ -1,9 +1,9 @@
 ---
 name: new-screen
-description: Create a new screen in a prototype of a Cogitato design workspace from a plain-language description, built only from the team's design kit, checked, and linked. Use when the designer asks for a new screen, page or step.
+description: Create a new screen in a prototype of a Prototato design workspace from a plain-language description, built only from the team's design kit, checked, and linked. Use when the designer asks for a new screen, page or step.
 when_to_use: 'For example "add a review screen before payment", "I need a new order history page", "make a screen where people pick a delivery slot".'
 argument-hint: "[what the screen is for]"
-allowed-tools: mcp__plugin_cogitato_kit__list_components mcp__plugin_cogitato_kit__get_component mcp__plugin_cogitato_kit__get_tokens mcp__plugin_cogitato_kit__create_screen mcp__plugin_cogitato_kit__add_state mcp__plugin_cogitato_kit__log_gap mcp__plugin_cogitato_kit__validate mcp__plugin_cogitato_kit__canvas_link
+allowed-tools: mcp__plugin_prototato_kit__list_components mcp__plugin_prototato_kit__get_component mcp__plugin_prototato_kit__get_tokens mcp__plugin_prototato_kit__create_screen mcp__plugin_prototato_kit__add_state mcp__plugin_prototato_kit__log_gap mcp__plugin_prototato_kit__validate mcp__plugin_prototato_kit__canvas_link
 ---
 
 # New screen

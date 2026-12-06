@@ -1,4 +1,4 @@
-import type { FlowManifest, FrameStatus as MaybeStatus } from "@cogitato/contract/browser";
+import type { FlowManifest, FrameStatus as MaybeStatus } from "@prototato/contract/browser";
 
 export type FrameStatus = NonNullable<MaybeStatus>;
 

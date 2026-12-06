@@ -1,6 +1,6 @@
 # ADR 016: Cogitato, brand at the edges, and how it's distributed
 
-- **Status:** Accepted. The name is provisional.
+- **Status:** Accepted. The name was provisional: superseded by [ADR 018](018-rename-to-prototato.md) (Prototato). The distribution parts still hold.
 - **Date:** 2026-11-02
 - **Resolves:** open decisions #13 (license) and #16 (npm scope); carries out the distribution phase of [ADR 015](015-open-core-and-hosted-platform.md)
 

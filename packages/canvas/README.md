@@ -1,11 +1,11 @@
-# @cogitato/canvas
+# @prototato/canvas
 
 The canvas ([07-canvas.md](../../docs/architecture/components/07-canvas.md), [ADR 012](../../docs/decisions/012-canvas.md)). It shows every screen state of a prototype as a frame, laid out as its flows, on [React Flow](https://reactflow.dev).
 
 Every prototype shows it at **`/__canvas`**. The runtime mounts `<Canvas />` there and loads it lazily.
 
 ```tsx
-import { Canvas } from "@cogitato/canvas";
+import { Canvas } from "@prototato/canvas";
 <Canvas base="" title="Acme Shop" kitHref="/__kit" />
 ```
 

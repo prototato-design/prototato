@@ -1,9 +1,9 @@
 {
-  "name": "@cogitato/template-workspace-react",
+  "name": "@prototato/template-workspace-react",
   "private": true,
   "license": "Apache-2.0",
   "version": "0.1.0",
-  "description": "Cogitato design workspace template: one design kit, a folder per prototype. Ships the Acme Shop kit and a checkout prototype.",
+  "description": "Prototato design workspace template: one design kit, a folder per prototype. Ships the Acme Shop kit and a checkout prototype.",
   "type": "module",
   "scripts": {
     "dev": "kit dev",
@@ -16,9 +16,9 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@cogitato/contract": "workspace:*",
-    "@cogitato/kit-cli": "workspace:*",
-    "@cogitato/kit-mcp": "workspace:*",
+    "@prototato/contract": "workspace:*",
+    "@prototato/kit-cli": "workspace:*",
+    "@prototato/kit-mcp": "workspace:*",
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
     "playwright": "^1.64.1",

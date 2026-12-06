@@ -1,6 +1,6 @@
 // Copies templates/workspace-react into this package's template/ folder for publishing, pinned to
 // this release: every workspace:* dependency becomes ^<version>, and the fixed version group
-// (ADR 016) means this package's version is every @cogitato package's version.
+// (ADR 016) means this package's version is every @prototato package's version.
 import { cpSync, existsSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -15,10 +15,10 @@ const SKIP = new Set(["node_modules", "dist", ".env"]);
 rmSync(out, { recursive: true, force: true });
 cpSync(source, out, { recursive: true, filter: (src) => !SKIP.has(basename(src)) });
 
-// npm drops .gitignore from published packages; create-cogitato renames it back.
+// npm drops .gitignore from published packages; create-prototato renames it back.
 renameSync(join(out, ".gitignore"), join(out, "_gitignore"));
 
-// The workspace's root and every prototype are the customer's work, not part of Cogitato: no
+// The workspace's root and every prototype are the customer's work, not part of Prototato: no
 // license or blurb of ours, and every workspace:* dependency pinned to this release.
 function pin(pkgPath, name) {
   const pkg = JSON.parse(readFileSync(pkgPath, "utf8"));
@@ -34,7 +34,7 @@ function pin(pkgPath, name) {
 
 pin(join(out, "package.json"), "my-design");
 
-// _pnpm-workspace.yaml stays as it is: create-cogitato renames it, and the underscore keeps a
+// _pnpm-workspace.yaml stays as it is: create-prototato renames it, and the underscore keeps a
 // create run inside another pnpm workspace from nesting one.
 const prototypesDir = join(out, "prototypes");
 for (const folder of existsSync(prototypesDir) ? readdirSync(prototypesDir) : []) {

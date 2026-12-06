@@ -1,6 +1,6 @@
 ---
 name: setup-machine
-description: Get this computer ready to run a Cogitato design workspace - install what's missing, install the workspace's parts, start a prototype, and check everything works. Use when the Cogitato session check reports setup problems, or when the designer says a prototype won't run or asks to set up.
+description: Get this computer ready to run a Prototato design workspace - install what's missing, install the workspace's parts, start a prototype, and check everything works. Use when the Prototato session check reports setup problems, or when the designer says a prototype won't run or asks to set up.
 argument-hint: ""
 ---
 
@@ -30,4 +30,4 @@ Work in the workspace root: the folder that contains `design/contract` and `prot
    - Start `pnpm dev <name>` in the background, with the prototype's name from `pnpm kit prototypes` (just `pnpm dev` if there's only one).
    - Once it's up, give them the address: http://localhost:5173, plus `/__kit` for the design kit.
    - Tell them that from now on they can just describe screens and states.
-8. Cogitato's tools load when a session starts. If they still aren't available after setup, ask the designer to start a new session.
+8. Prototato's tools load when a session starts. If they still aren't available after setup, ask the designer to start a new session.

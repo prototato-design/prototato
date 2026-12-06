@@ -6,7 +6,7 @@ import {
   type ComponentManifest,
   type DesignTokens,
   type ResolvedToken,
-} from "@cogitato/contract/browser";
+} from "@prototato/contract/browser";
 import { generateDemos } from "./demos.js";
 
 /** Everything /__kit shows. The Vite plugin's `virtual:kit/kit` module builds it. */

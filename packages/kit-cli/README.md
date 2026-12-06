@@ -1,6 +1,6 @@
-# @cogitato/kit-cli
+# @prototato/kit-cli
 
-The `kit` command: the deterministic engine behind Cogitato. Hooks, skills and the MCP server call into it ([02-kit-cli.md](../../docs/architecture/components/02-kit-cli.md)).
+The `kit` command: the deterministic engine behind Prototato. Hooks, skills and the MCP server call into it ([02-kit-cli.md](../../docs/architecture/components/02-kit-cli.md)).
 
 Run it anywhere inside a prototype; it finds the folder holding `design/contract`.
 
@@ -20,13 +20,13 @@ Run it anywhere inside a prototype; it finds the folder holding `design/contract
 | `kit save [--message]` | Saves a version: commit on a design branch, then push if there's a remote. |
 | `kit hook <post-edit\|session-start>` | Claude Code hook (JSON on stdin), used by the plugin. |
 
-Exit codes: 0 all good, 1 problems found (or a request kit refused, with a plain explanation), 2 couldn't run. Scaffolding edits files in place through the TypeScript parser and keeps their formatting ([ADR 011](../../docs/decisions/011-scaffolding-and-saving.md)). `--json` prints a `ValidationReport` (`@cogitato/contract`'s `report.schema.json`).
+Exit codes: 0 all good, 1 problems found (or a request kit refused, with a plain explanation), 2 couldn't run. Scaffolding edits files in place through the TypeScript parser and keeps their formatting ([ADR 011](../../docs/decisions/011-scaffolding-and-saving.md)). `--json` prints a `ValidationReport` (`@prototato/contract`'s `report.schema.json`).
 
 The rules and their codes are listed in [ADR 008](../../docs/decisions/008-token-css-and-validation-report.md). Every message is written for a designer, with a machine `suggestion` where there's an obvious fix.
 
 ## Library
 ```ts
-import { findProject, validate, exportFlows } from "@cogitato/kit-cli";
+import { findProject, validate, exportFlows } from "@prototato/kit-cli";
 const project = findProject()!;
 const { ok, issues } = validate(project, { files: ["src/screens/cart/screen.tsx"] });
 ```

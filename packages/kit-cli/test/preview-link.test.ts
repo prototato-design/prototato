@@ -14,9 +14,9 @@ const setKit = (ws: string, kit: object) => {
 
 it("builds the hosted canvas link from the workspace's previewUrl and org", () => {
   proto = copyTemplate();
-  setKit(dirname(dirname(proto)), { previewUrl: "https://{host}.cogitato-preview.app", org: "acme-shop-demo" });
+  setKit(dirname(dirname(proto)), { previewUrl: "https://{host}.prototato-preview.app", org: "acme-shop-demo" });
   expect(previewLink(projectAt(proto), "design/sam-0102")).toBe(
-    "https://design-sam-0102--checkout--acme-shop-demo.cogitato-preview.app/__canvas",
+    "https://design-sam-0102--checkout--acme-shop-demo.prototato-preview.app/__canvas",
   );
   expect(previewLink(projectAt(proto), "design/sam-0102", "cart.empty")).toMatch(/\/__canvas\?focus=cart.empty$/);
 });
@@ -30,6 +30,6 @@ it("has no link without hosting set up", () => {
 
 it("has no link when the org name is empty", () => {
   proto = copyTemplate();
-  setKit(dirname(dirname(proto)), { previewUrl: "https://{host}.cogitato-preview.app", org: "--" });
+  setKit(dirname(dirname(proto)), { previewUrl: "https://{host}.prototato-preview.app", org: "--" });
   expect(previewLink(projectAt(proto), "main")).toBeUndefined();
 });

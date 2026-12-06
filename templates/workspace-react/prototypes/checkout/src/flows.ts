@@ -1,4 +1,4 @@
-import { defineFlows } from "@cogitato/runtime";
+import { defineFlows } from "@prototato/runtime";
 
 // How screens connect. Each step is "{screen id}.{state}". `kit export-flows` turns this into
 // design/flows.json for the canvas; steps appear in the order they're first mentioned.

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// MCP server launcher. In a workspace with @cogitato/kit-mcp installed, it runs that server
+// MCP server launcher. In a workspace with @prototato/kit-mcp installed, it runs that server
 // (the version the workspace pins). Otherwise it answers as a tiny MCP server with no tools, so
 // Claude Code doesn't show a failed server, and its instructions say why there are no tools.
 import { createInterface } from "node:readline";
@@ -15,7 +15,7 @@ if (server) {
 } else {
   const instructions = root
     ? NOT_INSTALLED
-    : "This folder isn't a Cogitato design workspace, so Cogitato's tools aren't available here.";
+    : "This folder isn't a Prototato design workspace, so Prototato's tools aren't available here.";
   const send = (msg) => process.stdout.write(JSON.stringify({ jsonrpc: "2.0", ...msg }) + "\n");
   for await (const line of createInterface({ input: process.stdin })) {
     let msg;
@@ -31,7 +31,7 @@ if (server) {
         result: {
           protocolVersion: msg.params?.protocolVersion ?? "2025-06-18",
           capabilities: { tools: {} },
-          serverInfo: { name: "cogitato-kit", version: "0.0.0" },
+          serverInfo: { name: "prototato-kit", version: "0.0.0" },
           instructions,
         },
       });

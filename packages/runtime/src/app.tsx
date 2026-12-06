@@ -11,7 +11,7 @@ export const KIT_ROUTE = "/__kit";
 export const CANVAS_ROUTE = "/__canvas";
 
 // Loaded only when the canvas is opened, so screens don't pay for it.
-const Canvas = lazy(() => import("@cogitato/canvas").then((m) => ({ default: m.Canvas })));
+const Canvas = lazy(() => import("@prototato/canvas").then((m) => ({ default: m.Canvas })));
 
 /** React Router v7 behaviors, opted into now so prototypes don't log upgrade warnings. */
 export const ROUTER_FUTURE = { v7_startTransition: true, v7_relativeSplatPath: true } as const;
@@ -77,7 +77,7 @@ function DevChrome({ screen, fixtureKey }: { screen: ScreenDefinition; fixtureKe
   const screens = useScreens();
   return (
     <div className="kit-ui kit-ui-chrome" data-kit-chrome="">
-      <span className="kit-ui-chrome-label">Cogitato</span>
+      <span className="kit-ui-chrome-label">Prototato</span>
       <select
         aria-label="Screen"
         value={screen.id}

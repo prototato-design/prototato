@@ -41,7 +41,7 @@ Name, license, release process and the create command: [ADR 016](decisions/016-n
 
 **Exit:** a prototype created outside this repo installs from npm, validates, builds with snapshots, and loads the plugin from the public marketplace.
 
-Met on 2026-11-03 with 0.1.0 from public npm and the marketplace at `cogitato/cogitato`. Releases are staged by CI and made public by a maintainer (ADR 016). The platform repo is `cogitato/cogitato-platform` (private).
+Met on 2026-11-03 with 0.1.0 from public npm and the marketplace at `cogitato/cogitato`. Releases are staged by CI and made public by a maintainer (ADR 016). The product was then called Cogitato; it was renamed Prototato in 0.3.0 ([ADR 018](decisions/018-rename-to-prototato.md)), and the repos are now `prototato-design/prototato` and `prototato-design/prototato-platform` (private).
 
 ## Phase 4 — Annotations (2–3 weeks, platform repo)
 - Comment service with anchors, types, realtime, version awareness ([08](architecture/components/08-annotations.md))
@@ -57,7 +57,7 @@ Met on 2026-11-03 with 0.1.0 from public npm and the marketplace at `cogitato/co
 ## Phase 6 — Handoff (2 weeks)
 - `prepare-handoff`, `implement-handoff` ([09](architecture/components/09-handoff.md))
 
-**Exit:** a developer builds a real feature in production from a Cogitato spec.
+**Exit:** a developer builds a real feature in production from a Prototato spec.
 
 ## Later
 - Legacy-code and Figma-only intake paths

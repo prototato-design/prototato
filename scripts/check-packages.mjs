@@ -11,7 +11,7 @@ const expect = {
   "packages/canvas": ["dist/index.js"],
   "packages/kit-cli": ["bin/kit.js", "dist/cli.js", "dist/index.js", "dist/hosting.js", "dist/hosting.d.ts"],
   "packages/kit-mcp": ["bin/kit-mcp.js", "dist/index.js"],
-  "packages/create-cogitato": ["bin/create-cogitato.js", "dist/create.js", "template/package.json", "template/_gitignore", "template/_pnpm-workspace.yaml", "template/design/contract/tokens.json",
+  "packages/create-prototato": ["bin/create-prototato.js", "dist/create.js", "template/package.json", "template/_gitignore", "template/_pnpm-workspace.yaml", "template/design/contract/tokens.json",
     "template/kit/Button.tsx", "template/prototypes/checkout/package.json", "template/prototypes/checkout/design/flows.json"],
 };
 const forbidden = [/^src\//, /^test\//, /^fixtures\//, /\.test\./, /^template\/node_modules\//, /^template\/dist\//, /^tsconfig/];

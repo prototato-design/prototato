@@ -1,5 +1,5 @@
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
-import { findWorkspace, type Workspace } from "@cogitato/kit-cli";
+import { findWorkspace, type Workspace } from "@prototato/kit-cli";
 import { createServer } from "./server.js";
 
 export { SERVER_NAME, createServer } from "./server.js";
@@ -20,7 +20,7 @@ export function resolveWorkspace(env: NodeJS.ProcessEnv = process.env, cwd = pro
 export async function serveStdio(): Promise<void> {
   const ws = resolveWorkspace();
   if (!ws) {
-    process.stderr.write("kit-mcp: this folder isn't a Cogitato workspace (no design/contract folder here or above it).\n");
+    process.stderr.write("kit-mcp: this folder isn't a Prototato workspace (no design/contract folder here or above it).\n");
     process.exitCode = 1;
     return;
   }

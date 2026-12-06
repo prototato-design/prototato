@@ -23,7 +23,7 @@ describe("snapshots.json", () => {
 });
 
 describe("frame bridge messages", () => {
-  it("recognises Cogitato messages only", () => {
+  it("recognises Prototato messages only", () => {
     expect(isFrameMessage({ type: "kit:state", node: "cart.default" })).toBe(true);
     expect(isFrameMessage({ type: "webpackOk" })).toBe(false);
     expect(isFrameMessage("kit:state")).toBe(false);

@@ -19,5 +19,5 @@ Decisions needed before or during each phase. Leanings are proposals, not commit
 | 13 | License for the open packages | Before publishing | MIT, Apache 2.0, source-available (BSL, Elastic) | **Decided: Apache 2.0 with DCO sign-off** ([ADR 016](016-naming-and-distribution.md)) |
 | 14 | Saving without GitHub | Before non-technical customers | Require GitHub accounts, platform-backed saving | Require GitHub for the pilot; revisit with the hosted platform |
 | 15 | Pricing unit | Before the first paid customer | Editor seats (viewers free), per prototype, per company tier | Editor seats with free viewers, plus tiers for intake and SSO |
-| 16 | npm scope and registry | Distribution phase | `@protokit` (taken), another scope | **Decided: `@cogitato` on public npm, with the name provisional and the brand only at the edges** ([ADR 016](016-naming-and-distribution.md)) |
+| 16 | npm scope and registry | Distribution phase | `@protokit` (taken), another scope | **Decided: `@prototato` on public npm, with the brand only at the edges** ([ADR 018](018-rename-to-prototato.md); first published as `@cogitato`, [ADR 016](016-naming-and-distribution.md)) |
 | 17 | CLA for outside contributions | Before dual licensing, if ever | DCO only, CLA | DCO only while everything is Apache 2.0 |

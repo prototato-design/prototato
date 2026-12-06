@@ -68,7 +68,7 @@ export function useGoToState(): (node: string) => void {
     (node: string) => {
       const url = stateUrl(screens, node, search);
       if (url) navigate(url);
-      else console.warn(`[cogitato] There's no screen state called "${node}".`);
+      else console.warn(`[prototato] There's no screen state called "${node}".`);
     },
     [navigate, screens, search],
   );

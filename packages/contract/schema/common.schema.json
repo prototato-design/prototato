@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://kit.local/schema/common.schema.json",
   "title": "Common",
-  "description": "Shared definitions referenced by every other Cogitato schema.",
+  "description": "Shared definitions referenced by every other Prototato schema.",
   "$defs": {
     "schemaVersion": {
       "title": "SchemaVersion",

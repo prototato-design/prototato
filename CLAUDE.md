@@ -1,4 +1,4 @@
-# Cogitato — notes for Claude Code
+# Prototato — notes for Claude Code
 
 Read `docs/architecture/overview.md` and `docs/architecture/interfaces.md` before changing anything.
 
@@ -12,6 +12,6 @@ Read `docs/architecture/overview.md` and `docs/architecture/interfaces.md` befor
 
 ## Conventions
 - TypeScript, pnpm workspaces
-- The brand name (Cogitato) appears only at the edges: npm scope, plugin name, prose. Internal names stay brand-free (`design/`, `--kit-`, `kit:`, `/__kit-data/`), per ADR 016.
+- The brand name (Prototato) appears only at the edges: npm scope, plugin name, prose. Internal names stay brand-free (`design/`, `--kit-`, `kit:`, `/__kit-data/`), per ADR 016. The brand was renamed from Cogitato in ADR 018.
 - Changes that should reach npm need a changeset (`pnpm changeset`).
 - Schemas are JSON Schema; types are generated from them, never hand-written

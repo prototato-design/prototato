@@ -1,4 +1,4 @@
-// No Node imports: this module is the browser-safe `@cogitato/contract/tokens` entry.
+// No Node imports: this module is the browser-safe `@prototato/contract/tokens` entry.
 import type { DesignTokens, Issue, TokenType } from "./generated/types.js";
 import { pointer } from "./pointer.js";
 
@@ -358,5 +358,5 @@ export function tokensToCss(tokens: DesignTokens): string {
       `  ${name}: var(${name}-font-weight) var(${name}-font-size)${lineHeight} var(${name}-font-family);`,
     );
   }
-  return `/* Generated from tokens.json by @cogitato/contract. Do not edit. */\n:root {\n${lines.join("\n")}\n}\n`;
+  return `/* Generated from tokens.json by @prototato/contract. Do not edit. */\n:root {\n${lines.join("\n")}\n}\n`;
 }

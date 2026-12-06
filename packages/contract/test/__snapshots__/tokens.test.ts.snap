@@ -1,7 +1,7 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`tokensToCss > writes every token, keeping aliases as var() references 1`] = `
-"/* Generated from tokens.json by @cogitato/contract. Do not edit. */
+"/* Generated from tokens.json by @prototato/contract. Do not edit. */
 :root {
   --kit-color-brand-50: #eff6ff;
   --kit-color-brand-100: #dbeafe;

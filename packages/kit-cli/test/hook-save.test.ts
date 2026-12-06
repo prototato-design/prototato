@@ -3,7 +3,7 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import type { FlowManifest } from "@cogitato/contract";
+import type { FlowManifest } from "@prototato/contract";
 import { checkedByHook, describeChanges, postEditHook, projectAt, runHook, saveVersion, sessionStartHook, workspaceAt, type Project } from "../src/index.js";
 import { applyOps, copyTemplate, removeTemplate } from "./helpers.js";
 
@@ -52,7 +52,7 @@ describe("post-edit hook", () => {
     expect(postEditHook(project, edit("design/flows.json"))).toMatchObject({ decision: "block" });
   });
 
-  it("stays silent outside a Cogitato prototype", async () => {
+  it("stays silent outside a Prototato prototype", async () => {
     expect(await runHook("post-edit", { cwd: join(root, ".."), tool_input: { file_path: join(root, "..", "x.tsx") } })).toBeUndefined();
   });
 
@@ -64,7 +64,7 @@ describe("post-edit hook", () => {
       writeFileSync(file, readFileSync(file, "utf8").replace('data-kit-id="cart.checkout"', 'data-x="cart.checkout"'));
       const r = await runHook("post-edit", { cwd: ws, tool_input: { file_path: file } });
       expect(r?.decision).toBe("block");
-      expect(r?.reason).toMatch(/^Cogitato check of prototypes\/onboarding\/src\/screens\/cart\/screen\.tsx/);
+      expect(r?.reason).toMatch(/^Prototato check of prototypes\/onboarding\/src\/screens\/cart\/screen\.tsx/);
     } finally {
       removeTemplate(proto);
     }
@@ -98,7 +98,7 @@ describe("session-start hook", () => {
 
   it("gives Claude the prototype's shape and flags setup problems for the designer", async () => {
     const out = await sessionStartHook(project.workspace, { offline: true });
-    expect(out.systemMessage).toMatch(/^Cogitato: this design workspace isn't ready on this computer yet\. The prototype's parts aren't installed yet/);
+    expect(out.systemMessage).toMatch(/^Prototato: this design workspace isn't ready on this computer yet\. The prototype's parts aren't installed yet/);
     expect(out.hookSpecificOutput?.hookEventName).toBe("SessionStart");
     expect(out.hookSpecificOutput?.additionalContext).toContain("4 screens, 8 states");
     expect(out.hookSpecificOutput?.additionalContext).toContain("setup-machine");
@@ -143,12 +143,12 @@ describe("saveVersion", () => {
   it("links a preview for each prototype the branch changed", () => {
     const proto = copyTemplate({ second: true });
     const ws = dirname(dirname(proto));
-    const remote = mkdtempSync(join(tmpdir(), "cogitato-remote-"));
+    const remote = mkdtempSync(join(tmpdir(), "prototato-remote-"));
     const g = (cwd: string, ...args: string[]) => spawnSync("git", args, { cwd, encoding: "utf8" });
     try {
       const pkgPath = join(ws, "package.json");
       const pkg = JSON.parse(readFileSync(pkgPath, "utf8"));
-      writeFileSync(pkgPath, JSON.stringify({ ...pkg, kit: { previewUrl: "https://{host}.cogitato-preview.app", org: "acme" } }, null, 2));
+      writeFileSync(pkgPath, JSON.stringify({ ...pkg, kit: { previewUrl: "https://{host}.prototato-preview.app", org: "acme" } }, null, 2));
       g(remote, "init", "-q", "--bare", "-b", "main");
       g(ws, "init", "-q", "-b", "main");
       g(ws, "config", "user.name", "Sam Designer");
@@ -165,7 +165,7 @@ describe("saveVersion", () => {
 
       expect(r.pushed).toBe(true);
       expect(r.previews).toEqual([
-        { prototype: "onboarding", url: "https://design-sam-designer-20261112--onboarding--acme.cogitato-preview.app/__canvas" },
+        { prototype: "onboarding", url: "https://design-sam-designer-20261112--onboarding--acme.prototato-preview.app/__canvas" },
       ]);
       expect(r.message).toContain(r.previews[0]!.url);
     } finally {
@@ -182,10 +182,10 @@ describe("saveVersion previews on other default branches", () => {
   /** A two-prototype workspace with hosting set up, pushed to a bare remote on `branch` (no origin/HEAD). */
   const setUp = (branch: string) => {
     ws = dirname(dirname(copyTemplate({ second: true })));
-    remote = mkdtempSync(join(tmpdir(), "cogitato-remote-"));
+    remote = mkdtempSync(join(tmpdir(), "prototato-remote-"));
     const pkgPath = join(ws, "package.json");
     const pkg = JSON.parse(readFileSync(pkgPath, "utf8"));
-    writeFileSync(pkgPath, JSON.stringify({ ...pkg, kit: { previewUrl: "https://{host}.cogitato-preview.app", org: "acme" } }, null, 2));
+    writeFileSync(pkgPath, JSON.stringify({ ...pkg, kit: { previewUrl: "https://{host}.prototato-preview.app", org: "acme" } }, null, 2));
     g(remote, "init", "-q", "--bare", "-b", branch);
     g(ws, "init", "-q", "-b", branch);
     g(ws, "config", "user.name", "Sam Designer");
@@ -196,7 +196,7 @@ describe("saveVersion previews on other default branches", () => {
     g(ws, "push", "-q", "-u", "origin", branch);
   };
   const touch = (rel: string) => writeFileSync(join(ws, rel), readFileSync(join(ws, rel), "utf8") + "\n/* tweak */\n");
-  const url = (name: string) => `https://design-sam-designer-20261112--${name}--acme.cogitato-preview.app/__canvas`;
+  const url = (name: string) => `https://design-sam-designer-20261112--${name}--acme.prototato-preview.app/__canvas`;
   const now = new Date("2026-11-12T10:00:00Z");
   afterEach(() => {
     rmSync(ws, { recursive: true, force: true });

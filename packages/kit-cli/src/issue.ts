@@ -1,4 +1,4 @@
-import type { Issue } from "@cogitato/contract";
+import type { Issue } from "@prototato/contract";
 import ts from "typescript";
 
 export type { Issue };

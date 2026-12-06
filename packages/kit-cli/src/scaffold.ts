@@ -1,6 +1,6 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
-import type { ValidationResult } from "@cogitato/contract";
+import type { ValidationResult } from "@prototato/contract";
 import ts from "typescript";
 import { KitError } from "./errors.js";
 import { exportFlows } from "./export-flows.js";
@@ -118,7 +118,7 @@ function componentName(id: string): string {
 
 function screenSource(id: string, route: string, title: string): string {
   const name = componentName(id);
-  return `import { defineScreen } from "@cogitato/runtime";
+  return `import { defineScreen } from "@prototato/runtime";
 
 // Build this screen with components from the design kit (@/kit/...) and token variables only.
 function ${name}() {
@@ -227,7 +227,7 @@ function insertEdge(project: Project, e: AddEdgeOptions): string {
     const id = e.flow ?? splitNode(e.from).screen.split(".")[0]!;
     writeFileSync(
       path,
-      `import { defineFlows } from "@cogitato/runtime";
+      `import { defineFlows } from "@prototato/runtime";
 
 // How screens connect. Each step is "{screen id}.{state}".
 export default defineFlows([

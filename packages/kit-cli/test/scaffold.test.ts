@@ -1,7 +1,7 @@
 import { readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import type { FlowManifest, GapLog } from "@cogitato/contract";
+import type { FlowManifest, GapLog } from "@prototato/contract";
 import { KitError, addEdge, addGap, addState, createScreen, exportFlows, projectAt, stateLink, validate, type Project } from "../src/index.js";
 import { copyTemplate, removeTemplate } from "./helpers.js";
 

@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 
-// Shared with the hosted platform (@cogitato/kit-cli/hosting): the plugin prints preview links
+// Shared with the hosted platform (@prototato/kit-cli/hosting): the plugin prints preview links
 // and the platform serves previews, so both must name hosts and pick prototypes the same way.
 
 /** Paths that every prototype in a workspace depends on: a change here rebuilds them all. */

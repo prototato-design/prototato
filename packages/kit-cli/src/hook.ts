@@ -18,7 +18,7 @@ import { readRegistry } from "./registry.js";
 import { validate } from "./validate.js";
 import { validateWorkspace } from "./workspace.js";
 
-// Claude Code hooks for the Cogitato plugin. The plugin's launcher pipes the hook's JSON input
+// Claude Code hooks for the Prototato plugin. The plugin's launcher pipes the hook's JSON input
 // to `kit hook <event>` and passes the JSON printed here back to Claude Code. Fields follow the
 // Claude Code hooks reference (checked 2026-11-02).
 
@@ -74,9 +74,9 @@ export function postEditHook(project: Project, input: HookInput): HookOutput | u
   const r = validate(project, { files: [rel] });
   if (r.ok && r.issues.length === 0) return undefined;
   if (r.ok) {
-    return { hookSpecificOutput: { hookEventName: "PostToolUse", additionalContext: `Cogitato check of ${shown}:\n${formatResult(r)}` } };
+    return { hookSpecificOutput: { hookEventName: "PostToolUse", additionalContext: `Prototato check of ${shown}:\n${formatResult(r)}` } };
   }
-  return { decision: "block", reason: `Cogitato check of ${shown}: ${formatResult(r)}\n\n${FIX_ADVICE}` };
+  return { decision: "block", reason: `Prototato check of ${shown}: ${formatResult(r)}\n\n${FIX_ADVICE}` };
 }
 
 /** After an edit to the shared design contract: check the contract, and report problems in it. */
@@ -85,8 +85,8 @@ function contractEditHook(ws: Workspace, rel: string): HookOutput | undefined {
   if (!own.length) return undefined;
   const result = { ok: !own.some((i) => i.severity === "error"), issues: own };
   return result.ok
-    ? { hookSpecificOutput: { hookEventName: "PostToolUse", additionalContext: `Cogitato check of ${rel}:\n${formatResult(result)}` } }
-    : { decision: "block", reason: `Cogitato check of ${rel}: ${formatResult(result)}\n\n${FIX_ADVICE}` };
+    ? { hookSpecificOutput: { hookEventName: "PostToolUse", additionalContext: `Prototato check of ${rel}:\n${formatResult(result)}` } }
+    : { decision: "block", reason: `Prototato check of ${rel}: ${formatResult(result)}\n\n${FIX_ADVICE}` };
 }
 
 /** At session start: tell the designer (one line) and Claude (details) if the machine isn't ready. */
@@ -109,25 +109,25 @@ export async function sessionStartHook(ws: Workspace, opts: DoctorOptions = {}):
   });
   const first =
     (parts.length
-      ? `This is a Cogitato design workspace with ${parts.length} prototype${parts.length === 1 ? "" : "s"}: ${parts.join(", ")}. `
-      : "This is a Cogitato design workspace with no prototypes yet. ") +
+      ? `This is a Prototato design workspace with ${parts.length} prototype${parts.length === 1 ? "" : "s"}: ${parts.join(", ")}. `
+      : "This is a Prototato design workspace with no prototypes yet. ") +
     "The design kit (design/contract and kit/) is shared by all of them; each prototype is a folder in prototypes/. " +
     "When the person doesn't say which prototype they mean and there's more than one, ask.";
 
   const context = [
     first,
     "The person here is usually a designer: plain language, never ask them to run commands.",
-    `Use the Cogitato MCP tools (${MCP_TOOLS}) instead of reading design/contract files, and the Cogitato skills for building screens and states.`,
+    `Use the Prototato MCP tools (${MCP_TOOLS}) instead of reading design/contract files, and the Prototato skills for building screens and states.`,
     "Every edit is checked automatically and design/flows.json is regenerated after each one, so there's no need to run kit commands yourself.",
     ...(problems.length
-      ? ["", "Setup problems found:", ...problems.map((c) => `- ${c.message}`), "Offer to fix them with the Cogitato setup-machine skill, in plain words."]
+      ? ["", "Setup problems found:", ...problems.map((c) => `- ${c.message}`), "Offer to fix them with the Prototato setup-machine skill, in plain words."]
       : []),
     ...(warnings.length ? ["", "Notes:", ...warnings.map((c) => `- ${c.message}`)] : []),
   ].join("\n");
 
   return {
     ...(problems.length
-      ? { systemMessage: `Cogitato: this design workspace isn't ready on this computer yet. ${problems[0]!.message} Ask Claude to set it up.` }
+      ? { systemMessage: `Prototato: this design workspace isn't ready on this computer yet. ${problems[0]!.message} Ask Claude to set it up.` }
       : {}),
     hookSpecificOutput: { hookEventName: "SessionStart", additionalContext: context },
   };
@@ -135,7 +135,7 @@ export async function sessionStartHook(ws: Workspace, opts: DoctorOptions = {}):
 
 /**
  * Runs a hook from its JSON input. Returns undefined when there's nothing to say (including
- * when the session isn't in a Cogitato workspace at all).
+ * when the session isn't in a Prototato workspace at all).
  */
 export async function runHook(event: HookEvent, input: HookInput, start = input.cwd ?? process.cwd()): Promise<HookOutput | undefined> {
   const ws = findWorkspace(start);

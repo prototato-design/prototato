@@ -1,4 +1,4 @@
-import type { ComponentManifest } from "@cogitato/contract/browser";
+import type { ComponentManifest } from "@prototato/contract/browser";
 import { humanize } from "./define.js";
 
 export interface Demo {

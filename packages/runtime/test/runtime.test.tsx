@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { act, cleanup, fireEvent, render, screen as view, waitFor } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import type { ComponentManifest, DesignTokens } from "@cogitato/contract/browser";
+import type { ComponentManifest, DesignTokens } from "@prototato/contract/browser";
 import {
   PrototypeRoutes,
   ROUTER_FUTURE,

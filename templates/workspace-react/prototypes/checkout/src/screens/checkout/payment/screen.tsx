@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { defineScreen, useFixture, useFrameMode, useGoToState } from "@cogitato/runtime";
+import { defineScreen, useFixture, useFrameMode, useGoToState } from "@prototato/runtime";
 import { Page } from "@/components/Page";
 import { Banner } from "@/kit/Banner";
 import { Button } from "@/kit/Button";

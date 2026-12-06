@@ -1,6 +1,6 @@
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { validateProject, type ValidationResult } from "@cogitato/contract";
+import { validateProject, type ValidationResult } from "@prototato/contract";
 import { KitError } from "./errors.js";
 import { exportFlows } from "./export-flows.js";
 import { createScreen } from "./scaffold.js";
@@ -85,7 +85,7 @@ export function workspaceSuccess(ws: Workspace, opts: { contractOnly?: boolean }
 // Files a new prototype copies from an existing one, so it gets the same pinned versions and setup.
 const SKELETON = ["package.json", "index.html", "vite.config.ts", "tsconfig.json", ".env.example", "src/main.tsx", "src/styles/global.css"];
 
-const EMPTY_FLOWS = `import { defineFlows } from "@cogitato/runtime";
+const EMPTY_FLOWS = `import { defineFlows } from "@prototato/runtime";
 
 // How screens connect. Each step is "{screen id}.{state}". \`kit export-flows\` turns this into
 // design/flows.json for the canvas; steps appear in the order they're first mentioned.

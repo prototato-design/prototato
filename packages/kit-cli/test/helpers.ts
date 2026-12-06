@@ -28,7 +28,7 @@ export interface BadCase {
  * prototype's folder. With `second`, adds prototypes/onboarding as a copy of checkout.
  */
 export function copyTemplate(opts: { second?: boolean } = {}): string {
-  const ws = mkdtempSync(join(tmpdir(), "cogitato-ws-"));
+  const ws = mkdtempSync(join(tmpdir(), "prototato-ws-"));
   for (const part of ["design", "kit", "package.json"]) {
     cpSync(join(workspaceDir, part), join(ws, part), { recursive: true });
   }
@@ -67,7 +67,7 @@ export function removeTemplate(proto: string): void {
  * Returns the folder.
  */
 export function copyOldLayout(): string {
-  const root = mkdtempSync(join(tmpdir(), "cogitato-old-"));
+  const root = mkdtempSync(join(tmpdir(), "prototato-old-"));
   for (const part of ["design", "kit"]) cpSync(join(workspaceDir, part), join(root, part), { recursive: true });
   for (const part of ["src", "design", "package.json", "vite.config.ts", "index.html", "tsconfig.json"]) {
     cpSync(join(templateDir, part), join(root, part), { recursive: true });
