@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kit.local/schema/preview.schema.json",
+  "title": "PreviewInfo",
+  "description": "__kit-data/preview.json on a hosted preview. Never built: the hosted platform's edge serves it when it shows another branch's build because this prototype hasn't changed on this branch. Without it (404), the preview is this branch's own build.",
+  "type": "object",
+  "required": ["schemaVersion", "sameAs"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "sameAs": {
+      "description": "The branch whose build is shown, usually the default branch.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 255
+    }
+  }
+}
