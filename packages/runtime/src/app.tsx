@@ -5,6 +5,7 @@ import { AppContext, ScreenContext, stateUrl } from "./context.js";
 import { fixtureTitle, type ScreenDefinition } from "./define.js";
 import { isFrameMode, postFrameState, startFrameBridge } from "./frame.js";
 import { KitPreview, type KitData } from "./kit-preview.js";
+import { PreviewBanner } from "./preview-info.js";
 import { UI_CSS } from "./styles.js";
 
 export const KIT_ROUTE = "/__kit";
@@ -156,6 +157,7 @@ export function PrototypeRoutes({ screens, kit }: PrototypeConfig) {
   return (
     <AppContext.Provider value={{ screens }}>
       <style>{UI_CSS}</style>
+      <PreviewBanner />
       <Routes>
         <Route path="/" element={<Home />} />
         {screens.map((s) => (
