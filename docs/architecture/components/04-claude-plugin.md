@@ -3,7 +3,7 @@
 **Location:** `plugin/` (+ marketplace manifest at repo root)  ·  **Phase:** 2 (building skills), 5 (intake), 6 (handoff)
 
 ## Responsibility
-How Cogitato shows up inside Claude Code for both designers and developers.
+How Prototato shows up inside Claude Code for both designers and developers.
 
 ## Structure
 ```

@@ -11,7 +11,7 @@ import { spawnSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { createInterface } from "node:readline/promises";
 
-const ORDER = ["@cogitato/contract", "@cogitato/canvas", "@cogitato/kit-cli", "@cogitato/runtime", "@cogitato/kit-mcp", "create-cogitato"];
+const ORDER = ["@prototato/contract", "@prototato/canvas", "@prototato/kit-cli", "@prototato/runtime", "@prototato/kit-mcp", "create-prototato"];
 const [fixed] = JSON.parse(readFileSync(new URL("../.changeset/config.json", import.meta.url), "utf8")).fixed;
 if (ORDER.length !== fixed.length || !fixed.every((n) => ORDER.includes(n))) {
   console.error("The package list here doesn't match the fixed group in .changeset/config.json. Update ORDER first.");

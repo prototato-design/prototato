@@ -1,5 +1,5 @@
 import { existsSync, readFileSync } from "node:fs";
-import { readSchema } from "@cogitato/contract";
+import { readSchema } from "@prototato/contract";
 import ts from "typescript";
 import { findCalls, getProperty, issueAt, literalText, parseSource, propertyName, type Issue } from "./issue.js";
 import { LAYOUT, isScreenFile, type Project } from "./project.js";
@@ -74,7 +74,7 @@ const notStatic = (sf: ts.SourceFile, node: ts.Node, what: string, example: stri
     "code-screen-not-static",
     sf,
     node,
-    `Write ${what} as plain text, like ${example}, so Cogitato can find it without running the code.`,
+    `Write ${what} as plain text, like ${example}, so Prototato can find it without running the code.`,
   );
 
 /** Reads the defineScreen({...}) registration in one screen.tsx. */
@@ -181,7 +181,7 @@ export function readFlows(sf: ts.SourceFile): { flows: FlowEntry[]; issues: Issu
   const issues: Issue[] = [];
   const flows: FlowEntry[] = [];
   const flowsNotStatic = (node: ts.Node, what: string, example: string) =>
-    issueAt("code-flows-not-static", sf, node, `Write ${what} as plain text, like ${example}, so Cogitato can read it without running the code.`);
+    issueAt("code-flows-not-static", sf, node, `Write ${what} as plain text, like ${example}, so Prototato can read it without running the code.`);
 
   const call = findCalls(sf, "defineFlows")[0];
   if (!call) return { flows, issues };

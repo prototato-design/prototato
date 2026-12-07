@@ -1,9 +1,9 @@
 ---
 name: add-state
-description: Add a state to an existing screen of a prototype in a Cogitato design workspace (an error, empty, loading or other variation), connect it in the flow, check it and link it. Use when the designer asks for a variation of a screen.
+description: Add a state to an existing screen of a prototype in a Prototato design workspace (an error, empty, loading or other variation), connect it in the flow, check it and link it. Use when the designer asks for a variation of a screen.
 when_to_use: 'For example "show what happens when the card is expired", "add an empty state to the cart", "what does payment look like while it is processing".'
 argument-hint: "[screen and what the state shows]"
-allowed-tools: mcp__plugin_cogitato_kit__list_components mcp__plugin_cogitato_kit__get_component mcp__plugin_cogitato_kit__get_tokens mcp__plugin_cogitato_kit__add_state mcp__plugin_cogitato_kit__log_gap mcp__plugin_cogitato_kit__validate mcp__plugin_cogitato_kit__canvas_link
+allowed-tools: mcp__plugin_prototato_kit__list_components mcp__plugin_prototato_kit__get_component mcp__plugin_prototato_kit__get_tokens mcp__plugin_prototato_kit__add_state mcp__plugin_prototato_kit__log_gap mcp__plugin_prototato_kit__validate mcp__plugin_prototato_kit__canvas_link
 ---
 
 # Add a state

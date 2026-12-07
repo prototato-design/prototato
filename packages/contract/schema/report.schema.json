@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://kit.local/schema/report.schema.json",
   "title": "ValidationReport",
-  "description": "Output of `kit validate --json` (and every Cogitato validator). Read by hooks and the kit MCP server.",
+  "description": "Output of `kit validate --json` (and every Prototato validator). Read by hooks and the kit MCP server.",
   "type": "object",
   "required": ["schemaVersion", "ok", "issues"],
   "additionalProperties": false,

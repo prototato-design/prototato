@@ -3,7 +3,7 @@
 **Package:** `packages/handoff` + skills `prepare-handoff`, `implement-handoff`  ·  **Phase:** 6
 
 ## Responsibility
-Produce a spec a developer's Claude Code can build from, not a code dump. Format in [interfaces.md §5](../interfaces.md#5-handoff-spec--cogitatohandoffinitiativespecmd--specjson).
+Produce a spec a developer's Claude Code can build from, not a code dump. Format in [interfaces.md §5](../interfaces.md#5-handoff-spec--designhandoffinitiativespecmd--specjson-workspace-root).
 
 ## prepare-handoff (designer side)
 1. Asks for intent and acceptance criteria in plain language (or drafts them for approval).

@@ -1,15 +1,15 @@
 {
-  "name": "@cogitato/kit-mcp",
+  "name": "@prototato/kit-mcp",
   "version": "0.2.0",
   "description": "Kit MCP server: gives Claude Code structured access to a design workspace's contract and its prototypes' screens and states",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cogitato/cogitato.git",
+    "url": "git+https://github.com/prototato-design/prototato.git",
     "directory": "packages/kit-mcp"
   },
-  "homepage": "https://github.com/cogitato/cogitato/tree/main/packages/kit-mcp#readme",
-  "bugs": "https://github.com/cogitato/cogitato/issues",
+  "homepage": "https://github.com/prototato-design/prototato/tree/main/packages/kit-mcp#readme",
+  "bugs": "https://github.com/prototato-design/prototato/issues",
   "engines": {
     "node": ">=22"
   },
@@ -36,8 +36,8 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "@cogitato/contract": "workspace:*",
-    "@cogitato/kit-cli": "workspace:*",
+    "@prototato/contract": "workspace:*",
+    "@prototato/kit-cli": "workspace:*",
     "zod": "^4.6.7"
   },
   "devDependencies": {

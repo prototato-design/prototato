@@ -86,7 +86,7 @@ exports[`known-bad fixtures > contract-missing-name 1`] = `
 
 exports[`known-bad fixtures > contract-newer-schema-version 1`] = `
 [
-  "[error] contract/contract.json /schemaVersion: contract/contract.json was made with a newer version of Cogitato (format version 2). This version understands up to format version 1. Update Cogitato, then try again.",
+  "[error] contract/contract.json /schemaVersion: contract/contract.json was made with a newer version of Prototato (format version 2). This version understands up to format version 1. Update Prototato, then try again.",
 ]
 `;
 
@@ -140,7 +140,7 @@ exports[`known-bad fixtures > flows-missing-default-state 1`] = `
 
 exports[`known-bad fixtures > flows-newer-schema-version 1`] = `
 [
-  "[error] flows.json /schemaVersion: flows.json was made with a newer version of Cogitato (format version 3). This version understands up to format version 1. Update Cogitato, then try again.",
+  "[error] flows.json /schemaVersion: flows.json was made with a newer version of Prototato (format version 3). This version understands up to format version 1. Update Prototato, then try again.",
 ]
 `;
 

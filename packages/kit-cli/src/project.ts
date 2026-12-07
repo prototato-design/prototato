@@ -6,7 +6,7 @@ import {
   type ComponentManifest,
   type DesignTokens,
   type ResolvedToken,
-} from "@cogitato/contract";
+} from "@prototato/contract";
 import { KitError } from "./errors.js";
 
 /** Workspace conventions: one design kit for every prototype (no config file). */
@@ -84,7 +84,7 @@ export function projectIn(ws: Workspace, name: string): Project {
 /** The prototype whose folder is `root` (prototypes/<name>). */
 export function projectAt(root: string): Project {
   const ws = findWorkspace(root);
-  if (!ws) throw new KitError(`${root} isn't inside a Cogitato workspace (there's no design/contract folder above it).`);
+  if (!ws) throw new KitError(`${root} isn't inside a Prototato workspace (there's no design/contract folder above it).`);
   const name = basename(resolve(root));
   if (resolve(root) !== resolve(ws.abs(`${WORKSPACE_LAYOUT.prototypes}/${name}`))) {
     throw new KitError(`${root} isn't a prototype folder. Prototypes live in ${WORKSPACE_LAYOUT.prototypes}/<name> inside the workspace.`);

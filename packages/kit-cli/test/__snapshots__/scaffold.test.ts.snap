@@ -1,7 +1,7 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`createScreen > writes a screen that validates and shows up in flows.json with its arrow 1`] = `
-"import { defineScreen } from "@cogitato/runtime";
+"import { defineScreen } from "@prototato/runtime";
 
 // Build this screen with components from the design kit (@/kit/...) and token variables only.
 function ReviewScreen() {

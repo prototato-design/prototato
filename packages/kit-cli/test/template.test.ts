@@ -1,7 +1,7 @@
 import { readFileSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { tokenCssVar, validateFormat, type FlowManifest } from "@cogitato/contract";
+import { tokenCssVar, validateFormat, type FlowManifest } from "@prototato/contract";
 import { main } from "../src/cli.js";
 import { exportFlows, projectAt, readContract, validate } from "../src/index.js";
 import { applyOps, copyTemplate, referenceFlows, templateDir, removeTemplate, workspaceDir } from "./helpers.js";
@@ -112,6 +112,6 @@ describe("kit CLI", () => {
       process.chdir(cwd);
       vi.restoreAllMocks();
     }
-    expect(written.join("")).toMatch(/isn't a Cogitato workspace/);
+    expect(written.join("")).toMatch(/isn't a Prototato workspace/);
   });
 });

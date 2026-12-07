@@ -1,4 +1,4 @@
-import { tokenCssVar, type ResolvedToken } from "@cogitato/contract";
+import { tokenCssVar, type ResolvedToken } from "@prototato/contract";
 import type { ContractView } from "../project.js";
 
 // Which CSS properties must use tokens, and which token group sizes come from.

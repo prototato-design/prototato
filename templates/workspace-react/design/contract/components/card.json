@@ -1,5 +1,5 @@
 {
-  "$schema": "../../../node_modules/@cogitato/contract/schema/component.schema.json",
+  "$schema": "../../../node_modules/@prototato/contract/schema/component.schema.json",
   "name": "Card",
   "description": "Groups related content on a surface.",
   "source": "production",

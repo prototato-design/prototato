@@ -2,7 +2,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import type { CallToolResult } from "@modelcontextprotocol/sdk/types.js";
-import { tokenCssVar } from "@cogitato/contract";
+import { tokenCssVar } from "@prototato/contract";
 import {
   KitError,
   WORKSPACE_LAYOUT,
@@ -23,18 +23,18 @@ import {
   workspaceSuccess,
   type Workspace,
   type ScaffoldResult,
-} from "@cogitato/kit-cli";
+} from "@prototato/kit-cli";
 import { z } from "zod";
 
-// The kit MCP server: a thin layer over @cogitato/kit-cli. Every tool here calls a kit-cli
+// The kit MCP server: a thin layer over @prototato/kit-cli. Every tool here calls a kit-cli
 // function; nothing about the contract or the rules is decided in this package.
 
-export const SERVER_NAME = "cogitato-kit";
+export const SERVER_NAME = "prototato-kit";
 
 // package.json sits one folder up from both src/ and dist/.
 const { version: SERVER_VERSION } = createRequire(import.meta.url)("../package.json") as { version: string };
 
-const INSTRUCTIONS = `Tools for this Cogitato workspace's design contract (its design system) and its prototypes' screens.
+const INSTRUCTIONS = `Tools for this Prototato workspace's design contract (its design system) and its prototypes' screens.
 Use them instead of reading files in design/contract: list_components and get_component before using a kit component,
 get_tokens before choosing a color, size, space, radius or shadow. Create screens and states with create_screen and add_state,
 then fill in the UI. If the design needs something the kit doesn't have, use log_gap rather than improvising.
@@ -50,7 +50,7 @@ async function run(body: () => CallToolResult | Promise<CallToolResult>): Promis
     return await body();
   } catch (e) {
     if (e instanceof KitError) return text(e.message, true);
-    return text(`Something went wrong in the Cogitato tools: ${e instanceof Error ? e.message : String(e)}`, true);
+    return text(`Something went wrong in the Prototato tools: ${e instanceof Error ? e.message : String(e)}`, true);
   }
 }
 

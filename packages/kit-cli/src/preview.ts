@@ -13,7 +13,7 @@ export interface PreviewOptions {
 
 export interface PreviewResult {
   url: string;
-  /** The dev server Cogitato started, if it wasn't already running. Resolves when it exits. */
+  /** The dev server Prototato started, if it wasn't already running. Resolves when it exits. */
   server?: ChildProcess;
 }
 

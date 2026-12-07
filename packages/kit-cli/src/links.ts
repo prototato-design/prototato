@@ -41,7 +41,7 @@ export function canvasLink(project: Project, node: string, port = DEFAULT_PORT):
 
 /**
  * Hosted canvas for a branch, from the workspace's package.json:
- * `"kit": { "previewUrl": "https://{host}.cogitato-preview.app", "org": "acme-shop-demo" }`.
+ * `"kit": { "previewUrl": "https://{host}.prototato-preview.app", "org": "acme-shop-demo" }`.
  * `{host}` is previewHost(branch, prototype, org). Undefined when hosting isn't set up.
  */
 export function previewLink(project: Project, branch: string, node?: string): string | undefined {

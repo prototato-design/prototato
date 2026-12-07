@@ -1,11 +1,11 @@
 import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
-import { SCHEMA_VERSIONS, validateFlows, type FlowManifest } from "@cogitato/contract";
+import { SCHEMA_VERSIONS, validateFlows, type FlowManifest } from "@prototato/contract";
 import type { Issue } from "./issue.js";
 import { LAYOUT, type Project } from "./project.js";
 import type { FlowEntry, Registry } from "./registry.js";
 
-const FLOWS_SCHEMA = "../node_modules/@cogitato/contract/schema/flows.schema.json";
+const FLOWS_SCHEMA = "../node_modules/@prototato/contract/schema/flows.schema.json";
 
 function unknownStep(reg: Registry, flow: FlowEntry, ref: string, at: { file: string; line: number; column: number }): Issue {
   const dot = ref.lastIndexOf(".");

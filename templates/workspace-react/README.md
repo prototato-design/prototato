@@ -1,6 +1,6 @@
 # Your design workspace
 
-A design workspace made with [Cogitato](https://github.com/cogitato/cogitato): one design kit, shared by every prototype. Prototypes are real, coded screens and states, built from plain-language requests in Claude Code and kept to your team's design system.
+A design workspace made with [Prototato](https://github.com/prototato-design/prototato): one design kit, shared by every prototype. Prototypes are real, coded screens and states, built from plain-language requests in Claude Code and kept to your team's design system.
 
 ## What's in it
 - `design/contract/`: the rulebook for every prototype: tokens, components and do's and don'ts.
@@ -25,7 +25,7 @@ To use your team's own, replace `design/contract/` and the matching components i
 
 ### Hosting previews
 Each prototype is deployed on its own, one preview per branch, with its canvas at `/__canvas`.
-- **Cogitato-hosted:** set the preview address in the root `package.json`:
+- **Prototato-hosted:** set the preview address in the root `package.json`:
   ```json
   "kit": { "previewUrl": "https://{host}.<preview domain>", "org": "<org>" }
   ```

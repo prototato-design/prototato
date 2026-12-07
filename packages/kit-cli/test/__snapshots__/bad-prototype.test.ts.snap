@@ -33,7 +33,7 @@ exports[`seeded bad prototypes > css-unknown-token 1`] = `
 
 exports[`seeded bad prototypes > css-unreadable 1`] = `
 [
-  "[error] src/components/Broken.module.css:1 This stylesheet has a typo Cogitato can't read past (Unclosed block).",
+  "[error] src/components/Broken.module.css:1 This stylesheet has a typo Prototato can't read past (Unclosed block).",
 ]
 `;
 
@@ -75,7 +75,7 @@ exports[`seeded bad prototypes > kit-id-bad-format 1`] = `
 
 exports[`seeded bad prototypes > kit-id-computed 1`] = `
 [
-  "[warning] src/screens/cart/screen.tsx:19 This data-kit-id is computed, so Cogitato can't check it. Prefer plain text, like data-kit-id="cart.keep-shopping".",
+  "[warning] src/screens/cart/screen.tsx:19 This data-kit-id is computed, so Prototato can't check it. Prefer plain text, like data-kit-id="cart.keep-shopping".",
 ]
 `;
 
@@ -124,7 +124,7 @@ exports[`seeded bad prototypes > screen-duplicate 1`] = `
 
 exports[`seeded bad prototypes > screen-id-computed 1`] = `
 [
-  "[error] src/screens/cart/screen.tsx:59 Write the screen's id as plain text, like \`"checkout.payment"\`, so Cogitato can find it without running the code.",
+  "[error] src/screens/cart/screen.tsx:59 Write the screen's id as plain text, like \`"checkout.payment"\`, so Prototato can find it without running the code.",
 ]
 `;
 

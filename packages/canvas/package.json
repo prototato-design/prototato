@@ -1,15 +1,15 @@
 {
-  "name": "@cogitato/canvas",
+  "name": "@prototato/canvas",
   "version": "0.2.0",
-  "description": "The Cogitato canvas: every screen state of a prototype as a live frame, laid out as its flows",
+  "description": "The Prototato canvas: every screen state of a prototype as a live frame, laid out as its flows",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cogitato/cogitato.git",
+    "url": "git+https://github.com/prototato-design/prototato.git",
     "directory": "packages/canvas"
   },
-  "homepage": "https://github.com/cogitato/cogitato/tree/main/packages/canvas#readme",
-  "bugs": "https://github.com/cogitato/cogitato/issues",
+  "homepage": "https://github.com/prototato-design/prototato/tree/main/packages/canvas#readme",
+  "bugs": "https://github.com/prototato-design/prototato/issues",
   "engines": {
     "node": ">=22"
   },
@@ -31,7 +31,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@cogitato/contract": "workspace:*",
+    "@prototato/contract": "workspace:*",
     "@xyflow/react": "12.12.0"
   },
   "peerDependencies": {

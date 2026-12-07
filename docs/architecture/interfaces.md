@@ -20,7 +20,7 @@ acme-design/                       # workspace root
 ```
 
 ### Preview hosts
-`previewHost({ branch, prototype, org })` from `@cogitato/kit-cli/hosting` gives `<branch>--<prototype>--<org>` as one DNS label. Each part is slugged (lowercase letters, digits and single dashes), so a double dash only ever separates parts.
+`previewHost({ branch, prototype, org })` from `@prototato/kit-cli/hosting` gives `<branch>--<prototype>--<org>` as one DNS label. Each part is slugged (lowercase letters, digits and single dashes), so a double dash only ever separates parts.
 
 | Input | Host |
 |---|---|
@@ -138,7 +138,7 @@ Frame URL convention: `{baseUrl}{route}?fixture={fixture}&kit-frame=1`
 }
 ```
 
-**Frame bridge.** A prototype in frame mode posts these messages to its parent window (types in `@cogitato/contract/browser`, `bridge.ts`):
+**Frame bridge.** A prototype in frame mode posts these messages to its parent window (types in `@prototato/contract/browser`, `bridge.ts`):
 - `kit:state {node}` on load and after every move between states;
 - `kit:rects`, `kit:hover` and `kit:select`, for anchoring comments.
 

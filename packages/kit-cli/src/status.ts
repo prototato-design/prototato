@@ -1,4 +1,4 @@
-import { readSchema, type FlowManifest } from "@cogitato/contract";
+import { readSchema, type FlowManifest } from "@prototato/contract";
 import { KitError } from "./errors.js";
 import { exportFlows } from "./export-flows.js";
 import { readFlowsJson, writeManifest } from "./flows.js";

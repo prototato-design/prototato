@@ -1,10 +1,10 @@
 {
-  "name": "cogitato",
-  "displayName": "Cogitato",
-  "version": "0.4.0",
+  "name": "prototato",
+  "displayName": "Prototato",
+  "version": "0.5.0",
   "description": "Build coded prototypes from plain-language prompts, kept to your team's design system: screens, states, checks after every edit, and saving versions.",
   "author": {
-    "name": "Cogitato"
+    "name": "Prototato"
   },
   "license": "Apache-2.0",
   "keywords": [
@@ -12,6 +12,6 @@
     "design-system",
     "designers"
   ],
-  "repository": "https://github.com/cogitato/cogitato",
-  "homepage": "https://github.com/cogitato/cogitato"
+  "repository": "https://github.com/prototato-design/prototato",
+  "homepage": "https://github.com/prototato-design/prototato"
 }

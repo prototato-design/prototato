@@ -1,11 +1,11 @@
 import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
-import { kebabCase, validateFormat, type Gap, type GapLog } from "@cogitato/contract";
+import { kebabCase, validateFormat, type Gap, type GapLog } from "@prototato/contract";
 import { KitError } from "./errors.js";
 import { WORKSPACE_LAYOUT, type Project } from "./project.js";
 
 const FILE = `${WORKSPACE_LAYOUT.contract}/gaps.json`;
-const SCHEMA = "../../node_modules/@cogitato/contract/schema/gaps.schema.json";
+const SCHEMA = "../../node_modules/@prototato/contract/schema/gaps.schema.json";
 
 export interface AddGapOptions {
   kind: Gap["kind"];

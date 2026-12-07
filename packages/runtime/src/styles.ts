@@ -1,4 +1,4 @@
-// Styles for Cogitato's own UI (dev chrome, /__kit, helper pages). Not prototype code, so not
+// Styles for Prototato's own UI (dev chrome, /__kit, helper pages). Not prototype code, so not
 // held to the token rules; everything is prefixed `kit-ui-` to stay out of the prototype's way.
 export const UI_CSS = `
 .kit-ui { font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1f2937; }

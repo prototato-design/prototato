@@ -71,7 +71,7 @@ it("creates a new prototype that validates", () => {
   expect(listPrototypes(ws)).toEqual(["checkout", "onboarding"]);
   const pkg = JSON.parse(readFileSync(ws.abs("prototypes/onboarding/package.json"), "utf8"));
   expect(pkg.name).toBe("onboarding");
-  expect(pkg.dependencies["@cogitato/runtime"]).toBe(JSON.parse(readFileSync(ws.abs("prototypes/checkout/package.json"), "utf8")).dependencies["@cogitato/runtime"]);
+  expect(pkg.dependencies["@prototato/runtime"]).toBe(JSON.parse(readFileSync(ws.abs("prototypes/checkout/package.json"), "utf8")).dependencies["@prototato/runtime"]);
   expect(existsSync(ws.abs("prototypes/onboarding/src/screens/home/screen.tsx"))).toBe(true);
   expect(readFileSync(ws.abs("prototypes/onboarding/src/screens/home/screen.tsx"), "utf8")).toContain('route: "/home"');
   expect(r.files).toContain("prototypes/onboarding/src/flows.ts");

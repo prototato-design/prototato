@@ -4,7 +4,7 @@
     {
       "op": "write",
       "file": "src/screens/basket/screen.tsx",
-      "text": "import { defineScreen } from \"@cogitato/runtime\";\n\nexport default defineScreen({\n  id: \"basket\",\n  route: \"/\",\n  title: \"Basket\",\n  fixtures: { default: { data: {} } },\n  component: () => null,\n});\n"
+      "text": "import { defineScreen } from \"@prototato/runtime\";\n\nexport default defineScreen({\n  id: \"basket\",\n  route: \"/\",\n  title: \"Basket\",\n  fixtures: { default: { data: {} } },\n  component: () => null,\n});\n"
     }
   ],
   "expect": [

@@ -1,4 +1,4 @@
-import { defineScreen, useFixture, useGoToState } from "@cogitato/runtime";
+import { defineScreen, useFixture, useGoToState } from "@prototato/runtime";
 import { Page } from "@/components/Page";
 import { Button } from "@/kit/Button";
 import { Card } from "@/kit/Card";

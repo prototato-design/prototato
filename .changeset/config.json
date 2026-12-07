@@ -4,12 +4,12 @@
   "commit": false,
   "fixed": [
     [
-      "@cogitato/contract",
-      "@cogitato/runtime",
-      "@cogitato/canvas",
-      "@cogitato/kit-cli",
-      "@cogitato/kit-mcp",
-      "create-cogitato"
+      "@prototato/contract",
+      "@prototato/runtime",
+      "@prototato/canvas",
+      "@prototato/kit-cli",
+      "@prototato/kit-mcp",
+      "create-prototato"
     ]
   ],
   "linked": [],
@@ -17,8 +17,8 @@
   "baseBranch": "main",
   "updateInternalDependencies": "patch",
   "ignore": [
-    "@cogitato/template-workspace-react",
-    "@cogitato/template-checkout"
+    "@prototato/template-workspace-react",
+    "@prototato/template-checkout"
   ],
   "snapshot": {
     "prereleaseTemplate": "{tag}-{commit}"

@@ -1,7 +1,7 @@
 {
-  "$schema": "../node_modules/@cogitato/contract/schema/flows.schema.json",
+  "$schema": "../node_modules/@prototato/contract/schema/flows.schema.json",
   "schemaVersion": 1,
-  "commit": "532265b",
+  "commit": "ed480e7",
   "screens": [
     {
       "id": "cart",

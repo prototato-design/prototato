@@ -1,5 +1,5 @@
 import { spawnSync } from "node:child_process";
-import type { FlowManifest, Issue } from "@cogitato/contract";
+import type { FlowManifest, Issue } from "@prototato/contract";
 import { KitError } from "./errors.js";
 import { exportFlows } from "./export-flows.js";
 import { sameManifest } from "./flows.js";

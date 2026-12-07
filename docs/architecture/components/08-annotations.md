@@ -3,7 +3,7 @@
 **Location:** `apps/collab`  ·  **Phase:** 4
 
 ## Responsibility
-Real-time, element-anchored comments on canvas frames. Model in [interfaces.md §4](../interfaces.md#4-annotation-model--comment-service-exported-to-cogitatoannotations).
+Real-time, element-anchored comments on canvas frames. Model in [interfaces.md §4](../interfaces.md#4-annotation-model--comment-service-exported-to-designannotations-workspace-root).
 
 ## Behavior
 - Click an element in a live frame → frame bridge reports its `data-kit-id` → comment pins to it.

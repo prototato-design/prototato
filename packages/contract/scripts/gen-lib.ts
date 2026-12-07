@@ -23,7 +23,7 @@ const banner = `/* eslint-disable */
 /**
  * GENERATED FILE. Do not edit by hand.
  * Source: packages/contract/schema/*.schema.json
- * Regenerate with: pnpm --filter @cogitato/contract gen
+ * Regenerate with: pnpm --filter @prototato/contract gen
  */`;
 
 const allSchemaFiles = ["common.schema.json", ...rootSchemas];
@@ -71,7 +71,7 @@ export async function buildRootSchema(): Promise<JSONSchema> {
   for (const file of rootSchemas) properties[baseName(file)] = { $ref: `#/$defs/${baseName(file)}` };
   return {
     title: "KitSchemas",
-    description: "Index of every Cogitato format. Not a file format itself.",
+    description: "Index of every Prototato format. Not a file format itself.",
     type: "object",
     properties,
     required: Object.keys(properties),

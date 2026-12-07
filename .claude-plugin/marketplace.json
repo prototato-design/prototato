@@ -1,10 +1,10 @@
 {
-  "name": "cogitato",
-  "owner": { "name": "Cogitato" },
-  "description": "Cogitato's Claude Code plugin for designers building coded prototypes.",
+  "name": "prototato",
+  "owner": { "name": "Prototato" },
+  "description": "Prototato's Claude Code plugin for designers building coded prototypes.",
   "plugins": [
     {
-      "name": "cogitato",
+      "name": "prototato",
       "source": "./plugin",
       "description": "Build coded prototypes from plain-language prompts, kept to your team's design system."
     }

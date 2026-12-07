@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { InMemoryTransport } from "@modelcontextprotocol/sdk/inMemory.js";
-import type { GapLog } from "@cogitato/contract";
+import type { GapLog } from "@prototato/contract";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { createServer, resolveWorkspace } from "../src/index.js";
 
@@ -16,7 +16,7 @@ let client: Client;
 
 /** Copies the template workspace (no node_modules). With `second`, prototypes/onboarding is a copy of checkout. */
 function copyWorkspace(second = false): string {
-  const ws = mkdtempSync(join(tmpdir(), "cogitato-mcp-"));
+  const ws = mkdtempSync(join(tmpdir(), "prototato-mcp-"));
   for (const part of ["design", "kit", "package.json"]) cpSync(join(workspaceDir, part), join(ws, part), { recursive: true });
   const checkout = join(ws, "prototypes", "checkout");
   for (const part of ["src", "design", "package.json"]) cpSync(join(workspaceDir, "prototypes/checkout", part), join(checkout, part), { recursive: true });

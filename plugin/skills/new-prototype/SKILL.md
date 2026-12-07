@@ -17,4 +17,4 @@ Request: $ARGUMENTS
 4. **Start it.** Start `pnpm dev <name>` in the workspace root in the background, the way the setup-machine skill starts a prototype. Wait until it prints its local address (usually http://localhost:5173, or the next port if another prototype is already running).
 5. **Hand over:** tell the designer it's ready and uses the team's design kit, give them the address it printed with `/__canvas` on the end to see it on the canvas, and ask what the first screen should be.
 
-If this folder isn't a Cogitato workspace at all, there's no workspace to add to yet: create one with `npm create cogitato@latest <folder>` next to the current folder, and tell the designer to open it in Claude Code.
+If this folder isn't a Prototato workspace at all, there's no workspace to add to yet: create one with `npm create prototato@latest <folder>` next to the current folder, and tell the designer to open it in Claude Code.

@@ -3,7 +3,7 @@ import { createServer } from "node:net";
 import { readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { validateFormat, type FlowManifest } from "@cogitato/contract";
+import { validateFormat, type FlowManifest } from "@prototato/contract";
 import {
   canvasLink,
   exportFlows,

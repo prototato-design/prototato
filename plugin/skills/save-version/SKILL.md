@@ -3,7 +3,7 @@ name: save-version
 description: Save the designer's work as a version and share it, without them touching git. Use only when the designer asks to save, share or keep their work.
 argument-hint: "[what this version is, optional]"
 disable-model-invocation: true
-allowed-tools: mcp__plugin_cogitato_kit__validate mcp__plugin_cogitato_kit__save_version
+allowed-tools: mcp__plugin_prototato_kit__validate mcp__plugin_prototato_kit__save_version
 ---
 
 # Save a version

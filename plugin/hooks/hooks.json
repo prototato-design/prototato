@@ -1,5 +1,5 @@
 {
-  "description": "Cogitato: check every prototype edit against the design contract, and check the machine at session start.",
+  "description": "Prototato: check every prototype edit against the design contract, and check the machine at session start.",
   "hooks": {
     "PostToolUse": [
       {

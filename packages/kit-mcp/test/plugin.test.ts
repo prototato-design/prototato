@@ -29,15 +29,15 @@ function frontmatter(text: string): Record<string, string> {
 
 describe("plugin files", () => {
   it("has a manifest and a marketplace entry that point at each other", () => {
-    expect(readJson(join(plugin, ".claude-plugin/plugin.json")).name).toBe("cogitato");
+    expect(readJson(join(plugin, ".claude-plugin/plugin.json")).name).toBe("prototato");
     const market = readJson(join(repo, ".claude-plugin/marketplace.json"));
-    expect(market.plugins).toEqual([expect.objectContaining({ name: "cogitato", source: "./plugin" })]);
+    expect(market.plugins).toEqual([expect.objectContaining({ name: "prototato", source: "./plugin" })]);
   });
 
   it("is turned on by the template's project settings, from this repo's marketplace", () => {
     const settings = readJson(join(templateDir, ".claude/settings.json"));
     const market = readJson(join(repo, ".claude-plugin/marketplace.json"));
-    expect(settings.extraKnownMarketplaces[market.name].source).toMatchObject({ source: "github", repo: "cogitato/cogitato" });
+    expect(settings.extraKnownMarketplaces[market.name].source).toMatchObject({ source: "github", repo: "prototato-design/prototato" });
     expect(settings.enabledPlugins).toEqual({ [`${market.plugins[0].name}@${market.name}`]: true });
     // A relative-path source is what lets project settings fetch the plugin without an install step.
     expect(market.plugins[0].source).toMatch(/^\.\//);
@@ -65,8 +65,8 @@ describe("plugin files", () => {
       expect(fm.name).toBe(name);
       expect(fm.description!.length).toBeGreaterThan(40);
       for (const tool of (fm["allowed-tools"] ?? "").split(/\s+/).filter(Boolean)) {
-        expect(tool).toMatch(/^mcp__plugin_cogitato_kit__/);
-        expect(TOOLS).toContain(tool.replace("mcp__plugin_cogitato_kit__", ""));
+        expect(tool).toMatch(/^mcp__plugin_prototato_kit__/);
+        expect(TOOLS).toContain(tool.replace("mcp__plugin_prototato_kit__", ""));
       }
     }
     expect(frontmatter(readFileSync(join(plugin, "skills/save-version/SKILL.md"), "utf8"))["disable-model-invocation"]).toBe("true");
@@ -77,12 +77,12 @@ describe("plugin launchers", () => {
   let bare: string; // a prototype with nothing installed
   let other: string; // not a prototype at all
   beforeAll(() => {
-    bare = mkdtempSync(join(tmpdir(), "cogitato-bare-"));
+    bare = mkdtempSync(join(tmpdir(), "prototato-bare-"));
     for (const part of ["design", "kit", "package.json"]) cpSync(join(templateDir, part), join(bare, part), { recursive: true });
     for (const part of ["src", "design", "package.json"]) {
       cpSync(join(templateDir, "prototypes/checkout", part), join(bare, "prototypes/checkout", part), { recursive: true });
     }
-    other = mkdtempSync(join(tmpdir(), "cogitato-other-"));
+    other = mkdtempSync(join(tmpdir(), "prototato-other-"));
   });
   afterAll(() => {
     rmSync(bare, { recursive: true, force: true });
@@ -100,11 +100,11 @@ describe("plugin launchers", () => {
   it("runs the prototype's own kit for the hooks", () => {
     expect(hook("post-edit", templateDir, { tool_name: "Edit", tool_input: { file_path: join(templateDir, "prototypes/checkout/src/mocks/cart.ts") } })).toBeUndefined();
     const start = hook("session-start", templateDir);
-    expect(start?.hookSpecificOutput.additionalContext).toContain("This is a Cogitato design workspace with 1 prototype: checkout (4 screens, 8 states).");
+    expect(start?.hookSpecificOutput.additionalContext).toContain("This is a Prototato design workspace with 1 prototype: checkout (4 screens, 8 states).");
   });
 
   it("offers setup when the prototype's parts aren't installed, and stays quiet elsewhere", () => {
-    expect(hook("session-start", bare)?.systemMessage).toContain("Cogitato's tools aren't installed in this design workspace yet");
+    expect(hook("session-start", bare)?.systemMessage).toContain("Prototato's tools aren't installed in this design workspace yet");
     expect(hook("post-edit", bare, { tool_input: { file_path: join(bare, "prototypes/checkout/src/flows.ts") } })).toBeUndefined();
     expect(hook("session-start", other)).toBeUndefined();
   });
@@ -124,7 +124,7 @@ describe("plugin launchers", () => {
   }, 20_000);
 
   it("answers with no tools, and says why, when there's no server to start", async () => {
-    for (const [dir, why] of [[bare, "aren't installed in this design workspace yet"], [other, "isn't a Cogitato design workspace"]] as const) {
+    for (const [dir, why] of [[bare, "aren't installed in this design workspace yet"], [other, "isn't a Prototato design workspace"]] as const) {
       const client = await connect(dir);
       expect((await client.listTools()).tools).toEqual([]);
       expect(client.getInstructions()).toContain(why);

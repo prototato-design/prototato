@@ -1,6 +1,6 @@
 # Design workspace: notes for Claude Code
 
-This is a Cogitato design workspace: one design kit, shared by every prototype in `prototypes/`.
+This is a Prototato design workspace: one design kit, shared by every prototype in `prototypes/`.
 The person working here is usually a designer, not a developer: explain things in plain language,
 and never ask them to run commands.
 
@@ -19,14 +19,14 @@ and never ask them to run commands.
 ## How screens work
 These paths are inside the prototype's folder, `prototypes/<name>/`.
 - One folder per screen under `prototypes/<name>/src/screens/`, with a `screen.tsx` that default-exports `defineScreen({ id, route, title, fixtures, component })`.
-- Write `id`, `route`, `title`, the fixture names and fixture titles as plain text. Cogitato reads them without running the code.
+- Write `id`, `route`, `title`, the fixture names and fixture titles as plain text. Prototato reads them without running the code.
 - Every screen has a `default` fixture. Other fixtures are its states ("card-declined"); `?fixture=<name>` opens one.
 - Read state data with `useFixture()`. Move between states with `useGoToState()("screen.id.state")`.
 - Every interactive element (and every kit component with an `on...` prop) needs `data-kit-id="{screen id}.{element name}"`, e.g. `checkout.payment.submit`. Keep ids stable: comments are pinned to them.
 - `prototypes/<name>/src/flows.ts` lists how states connect. Add an edge when you add a way to move between states.
 
-## Cogitato tools
-With the Cogitato plugin on, prefer its tools over reading or hand-editing files. When there's more than one prototype, the tools take a `prototype` (its folder name in `prototypes/`).
+## Prototato tools
+With the Prototato plugin on, prefer its tools over reading or hand-editing files. When there's more than one prototype, the tools take a `prototype` (its folder name in `prototypes/`).
 - `list_prototypes` lists the prototypes in this workspace.
 - The kit MCP tools `list_components`, `get_component` and `get_tokens` describe the contract.
 - `create_screen` and `add_state` scaffold screens and states.
@@ -40,6 +40,6 @@ With the Cogitato plugin on, prefer its tools over reading or hand-editing files
 
 ## Checking work
 - `pnpm kit validate` checks every prototype and the shared contract; fix every problem it reports before finishing.
-- `prototypes/<name>/design/flows.json` (the canvas reads it) is generated from the screens and `src/flows.ts`. With the Cogitato plugin on, it updates itself after every edit; otherwise run `pnpm kit export-flows`. Never edit it by hand, and commit it.
+- `prototypes/<name>/design/flows.json` (the canvas reads it) is generated from the screens and `src/flows.ts`. With the Prototato plugin on, it updates itself after every edit; otherwise run `pnpm kit export-flows`. Never edit it by hand, and commit it.
 - `pnpm dev <name>` runs one prototype; `/__kit` shows the design kit. `pnpm kit prototypes` lists them.
 - A new prototype: use the `new-prototype` skill, or `pnpm kit new-prototype <name>`, then `pnpm install`.

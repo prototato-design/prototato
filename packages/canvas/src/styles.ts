@@ -1,4 +1,4 @@
-// Styles for the canvas. Cogitato's own UI, not prototype code, so not held to the token rules;
+// Styles for the canvas. Prototato's own UI, not prototype code, so not held to the token rules;
 // everything is prefixed `kit-canvas-` to stay out of the prototype's way.
 export const CANVAS_CSS = `
 .kit-canvas { position: fixed; inset: 0; display: flex; flex-direction: column; background: #f3f4f6;

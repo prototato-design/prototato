@@ -69,7 +69,7 @@ describe("schemaVersion guard", () => {
     const r = validateFormat("flows", { ...flows, schemaVersion: 2 }, "flows.json");
     expect(r.ok).toBe(false);
     expect(r.issues).toHaveLength(1);
-    expect(r.issues[0]?.message).toMatch(/Update Cogitato/);
+    expect(r.issues[0]?.message).toMatch(/Update Prototato/);
   });
 
   it("reports a missing version through the schema", () => {

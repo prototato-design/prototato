@@ -3,7 +3,7 @@
 **Package:** `packages/contract`  ·  **Phase:** 0
 
 ## Responsibility
-Define and validate the design contract: tokens, component manifests, rules, decisions, gaps. See [interfaces.md §1](../interfaces.md#1-design-contract--cogitatocontract).
+Define and validate the design contract: tokens, component manifests, rules, decisions, gaps. See [interfaces.md §1](../interfaces.md#1-design-contract--designcontract-workspace-root).
 
 ## Deliverables
 - JSON Schemas for `contract.json`, component manifests, `decisions.json`, `gaps.json`

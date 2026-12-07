@@ -4,7 +4,7 @@ import type { IncomingMessage, ServerResponse } from "node:http";
 import { basename, dirname, join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import type { Connect, Plugin, ViteDevServer } from "vite";
-import { tokensToCss, type DesignTokens } from "@cogitato/contract/browser";
+import { tokensToCss, type DesignTokens } from "@prototato/contract/browser";
 
 const TOKENS_CSS = "virtual:kit/tokens.css";
 const KIT = "virtual:kit/kit";
@@ -106,10 +106,10 @@ type KitCli = {
   KitError: new (...args: never[]) => Error;
 };
 
-/** The prototype's own @cogitato/kit-cli. Status changes go through it so the rules live in one place. */
+/** The prototype's own @prototato/kit-cli. Status changes go through it so the rules live in one place. */
 async function loadKitCli(root: string): Promise<KitCli | undefined> {
   try {
-    const entry = createRequire(join(root, "package.json")).resolve("@cogitato/kit-cli");
+    const entry = createRequire(join(root, "package.json")).resolve("@prototato/kit-cli");
     return (await import(pathToFileURL(entry).href)) as KitCli;
   } catch {
     return undefined;
@@ -129,7 +129,7 @@ function canvasMiddleware(p: Paths): Connect.NextHandleFunction {
       const kit = await loadKitCli(p.root);
       if (req.method === "GET") return json(res, 200, { editable: Boolean(kit) });
       if (req.method !== "POST") return json(res, 405, { message: "Use GET or POST." });
-      if (!kit) return json(res, 501, { message: "Cogitato's tools aren't installed in this prototype, so statuses can't be changed here." });
+      if (!kit) return json(res, 501, { message: "Prototato's tools aren't installed in this prototype, so statuses can't be changed here." });
       try {
         const { node, status } = JSON.parse(await readBody(req)) as { node?: string; status?: string };
         kit.setStatus(kit.findProject(p.root), String(node), String(status));
@@ -142,7 +142,7 @@ function canvasMiddleware(p: Paths): Connect.NextHandleFunction {
 }
 
 /**
- * Cogitato's Vite plugin. The design contract and the coded kit come from the workspace above
+ * Prototato's Vite plugin. The design contract and the coded kit come from the workspace above
  * the prototype. Adds the `@` → `src` and `@/kit/` → workspace kit aliases, `virtual:kit/tokens.css`
  * (token CSS built from the workspace's design/contract/tokens.json) and `virtual:kit/kit` (data for /__kit). For the
  * canvas it serves /__kit-data/flows.json and /__kit-data/status in dev, and writes

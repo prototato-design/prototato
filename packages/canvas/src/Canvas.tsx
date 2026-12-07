@@ -11,7 +11,7 @@ import {
   type Viewport,
 } from "@xyflow/react";
 import "@xyflow/react/dist/style.css";
-import { isFrameMessage, type FlowManifest, type SnapshotManifest } from "@cogitato/contract/browser";
+import { isFrameMessage, type FlowManifest, type SnapshotManifest } from "@prototato/contract/browser";
 import { FrameCard, type FrameCardNode, type FrameMode } from "./FrameCard.js";
 import {
   FRAME_SIZES,

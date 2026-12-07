@@ -1,4 +1,4 @@
-import type { ValidationResult } from "@cogitato/contract";
+import type { ValidationResult } from "@prototato/contract";
 
 const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
 

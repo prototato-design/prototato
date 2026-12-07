@@ -1,16 +1,16 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "extraKnownMarketplaces": {
-    "cogitato": {
+    "prototato": {
       "source": {
         "source": "github",
-        "repo": "cogitato/cogitato",
+        "repo": "prototato-design/prototato",
         "sparsePaths": [".claude-plugin", "plugin"]
       },
       "autoUpdate": true
     }
   },
   "enabledPlugins": {
-    "cogitato@cogitato": true
+    "prototato@prototato": true
   }
 }

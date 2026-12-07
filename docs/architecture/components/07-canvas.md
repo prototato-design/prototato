@@ -18,12 +18,12 @@ The Figma-like overview: every screen and state as a live, interactive frame, la
 Generated at build time (Playwright screenshot per frame, uploaded with the preview deploy) so zoomed-out views load instantly.
 
 ## Decided (Phase 3)
-- **Library:** React Flow, packaged as `@cogitato/canvas` and mounted at `/__canvas` in every prototype, so it's same-site with its frames ([ADR 012](../../decisions/012-canvas.md)).
+- **Library:** React Flow, packaged as `@prototato/canvas` and mounted at `/__canvas` in every prototype, so it's same-site with its frames ([ADR 012](../../decisions/012-canvas.md)).
 - **Bridge:** accepts messages only from its own iframes on its own origin.
 - **Status:** read from and written to `flows.json` ([ADR 014](../../decisions/014-frame-status.md)).
 
 ## Still open
-- **Team canvas (Phase 4):** one site that switches between branch previews, with comments. It reuses `@cogitato/canvas`. It needs cross-origin framing (`frame-ancestors` widened to its origin) and an origin allowlist per preview.
+- **Team canvas (Phase 4):** one site that switches between branch previews, with comments. It reuses `@prototato/canvas`. It needs cross-origin framing (`frame-ancestors` widened to its origin) and an origin allowlist per preview.
 - **Variant comparison:** side by side (Later).
 
 ## Done when

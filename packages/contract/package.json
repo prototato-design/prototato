@@ -1,15 +1,15 @@
 {
-  "name": "@cogitato/contract",
+  "name": "@prototato/contract",
   "version": "0.2.0",
-  "description": "JSON Schemas, generated types and validators for the Cogitato shared formats",
+  "description": "JSON Schemas, generated types and validators for the Prototato shared formats",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cogitato/cogitato.git",
+    "url": "git+https://github.com/prototato-design/prototato.git",
     "directory": "packages/contract"
   },
-  "homepage": "https://github.com/cogitato/cogitato/tree/main/packages/contract#readme",
-  "bugs": "https://github.com/cogitato/cogitato/issues",
+  "homepage": "https://github.com/prototato-design/prototato/tree/main/packages/contract#readme",
+  "bugs": "https://github.com/prototato-design/prototato/issues",
   "engines": {
     "node": ">=22"
   },

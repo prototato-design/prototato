@@ -4,7 +4,7 @@ import { createServer } from "node:net";
 import { createRequire } from "node:module";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
-import { SCHEMA_VERSIONS, validateFormat, type FlowManifest, type SnapshotManifest } from "@cogitato/contract";
+import { SCHEMA_VERSIONS, validateFormat, type FlowManifest, type SnapshotManifest } from "@prototato/contract";
 import { isServerUp } from "./doctor.js";
 import { readFlowsJson } from "./flows.js";
 import type { Project } from "./project.js";

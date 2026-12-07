@@ -2,7 +2,7 @@
 /**
  * GENERATED FILE. Do not edit by hand.
  * Source: packages/contract/schema/*.schema.json
- * Regenerate with: pnpm --filter @cogitato/contract gen
+ * Regenerate with: pnpm --filter @prototato/contract gen
  */
 
 /**
@@ -56,7 +56,7 @@ export type SpecUsedIn = ScreenId[];
 export type Severity = "error" | "warning";
 
 /**
- * Index of every Cogitato format. Not a file format itself.
+ * Index of every Prototato format. Not a file format itself.
  */
 export interface KitSchemas {
   contract: ContractMetadata;
@@ -467,7 +467,7 @@ export interface OpenQuestion {
   owner?: string;
 }
 /**
- * Output of `kit validate --json` (and every Cogitato validator). Read by hooks and the kit MCP server.
+ * Output of `kit validate --json` (and every Prototato validator). Read by hooks and the kit MCP server.
  */
 export interface ValidationReport {
   schemaVersion: SchemaVersion;

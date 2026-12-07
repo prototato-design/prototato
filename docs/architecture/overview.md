@@ -6,7 +6,7 @@ Source: the "Designer–Developer Prototype Collaboration" doc. This file turns 
 
 A system that lets a designer build real, coded prototypes with Claude Code on their own machine, constrained to their team's design system, and then review, annotate and hand those prototypes off to developers on a shared canvas.
 
-Working name: **Cogitato**.
+Working name: **Prototato**.
 
 ## Guiding principles
 
@@ -15,7 +15,7 @@ Working name: **Cogitato**.
 3. **Enforce, don't ask.** Rules live in hooks and validators, not just in prompts.
 4. **Designers never see the machinery.** No terminal, no git, no dev server management.
 5. **Plain files, in git.** Contracts, fixtures, flows and specs are files in the prototype repo. Only live comments live in a service.
-6. **Claude Code first, local only.** v1 targets teams with Claude and Claude Code, running locally in the desktop app. Hosting is separate: the Cogitato platform builds and hosts previews.
+6. **Claude Code first, local only.** v1 targets teams with Claude and Claude Code, running locally in the desktop app. Hosting is separate: the Prototato platform builds and hosts previews.
 
 ## System map
 
@@ -27,7 +27,7 @@ flowchart LR
     Brand[Brand docs]
   end
 
-  subgraph Plugin["Cogitato Claude Code plugin"]
+  subgraph Plugin["Prototato Claude Code plugin"]
     Intake[Intake skill + auditor agent]
     Skills[Designer skills]
     Hooks[Validation hooks]
@@ -43,7 +43,7 @@ flowchart LR
 
   CLI[kit CLI: validate, preview, export]
 
-  subgraph Hosted["Hosted (Cogitato platform)"]
+  subgraph Hosted["Hosted (Prototato platform)"]
     Preview[Branch preview deploys]
     Canvas[Canvas app]
   end
@@ -81,7 +81,7 @@ flowchart LR
 
 ## Two repos, not one
 
-- **Cogitato repo** (this one): the tooling. Monorepo with the packages, plugin, canvas and template.
+- **Prototato repo** (this one): the tooling. Monorepo with the packages, plugin, canvas and template.
 - **Prototype repo** (one per product): created by intake from the template. Holds that product's contract, prototype code, fixtures, flows and specs. Designers work here.
 
 ## Data flow, end to end

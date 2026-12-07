@@ -3,7 +3,7 @@ import { cpSync, existsSync, readFileSync, readdirSync, renameSync, writeFileSyn
 import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-// `npm create cogitato@latest my-design`: a new design workspace from the bundled template, pinned to
+// `npm create prototato@latest my-design`: a new design workspace from the bundled template, pinned to
 // this release. Messages are for designers as much as developers: plain words, no jargon.
 
 export const TEMPLATE_DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "template");
@@ -48,7 +48,7 @@ const run = (cmd: string, args: string[], cwd: string) =>
 export function createWorkspace(opts: CreateOptions): CreateResult {
   const log = opts.log ?? (() => {});
   const template = opts.templateDir ?? TEMPLATE_DIR;
-  if (!existsSync(template)) throw new CreateError("This copy of create-cogitato has no template in it. Reinstall it, or report the problem.");
+  if (!existsSync(template)) throw new CreateError("This copy of create-prototato has no template in it. Reinstall it, or report the problem.");
   const dir = resolve(opts.target);
   if (existsSync(dir) && readdirSync(dir).length) {
     throw new CreateError(`The folder "${opts.target}" already has files in it. Pick a new folder name.`);
@@ -80,7 +80,7 @@ export function createWorkspace(opts: CreateOptions): CreateResult {
     // Old git has no -b: then it starts on its own default branch, which saving copes with.
     if (run("git", ["init", "-q", "-b", "main"], dir) || run("git", ["init", "-q"], dir)) {
       git = "initialized";
-      if (run("git", ["add", "-A"], dir) && run("git", ["commit", "-q", "-m", "Start the design workspace from Cogitato"], dir)) git = "committed";
+      if (run("git", ["add", "-A"], dir) && run("git", ["commit", "-q", "-m", "Start the design workspace from Prototato"], dir)) git = "committed";
       // Usually git doesn't know your name and email yet. Saving a version later sorts it out.
       else log("Git history is started, but the first save didn't happen. That's fine: open the folder in Claude Code and ask it to set up this computer.");
     }
@@ -95,9 +95,9 @@ export function createWorkspace(opts: CreateOptions): CreateResult {
   return { dir, name, installed, prototypes, git };
 }
 
-const USAGE = `Start a Cogitato design workspace: one design kit, a folder per prototype.
+const USAGE = `Start a Prototato design workspace: one design kit, a folder per prototype.
 
-  npm create cogitato@latest <folder> [-- --no-install] [--no-git]
+  npm create prototato@latest <folder> [-- --no-install] [--no-git]
 
 Usually there's one per team or company. Then open the folder in Claude Code and describe your first screen.`;
 

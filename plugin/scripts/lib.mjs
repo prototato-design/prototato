@@ -3,7 +3,7 @@
 import { existsSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 
-/** Walks up from `from` to the folder holding design/contract (a Cogitato design workspace). */
+/** Walks up from `from` to the folder holding design/contract (a Prototato design workspace). */
 export function findWorkspace(from) {
   let dir = resolve(from);
   for (;;) {
@@ -14,9 +14,9 @@ export function findWorkspace(from) {
   }
 }
 
-/** Path of a file inside one of the workspace's installed @cogitato packages, if it's there. */
+/** Path of a file inside one of the workspace's installed @prototato packages, if it's there. */
 export function installed(root, pkg, file) {
-  const path = join(root, "node_modules", "@cogitato", pkg, file);
+  const path = join(root, "node_modules", "@prototato", pkg, file);
   return existsSync(path) ? path : undefined;
 }
 
@@ -26,4 +26,4 @@ export function startDir(input = {}) {
 }
 
 export const NOT_INSTALLED =
-  "Cogitato's tools aren't installed in this design workspace yet, so screens can't be checked or created. Ask Claude to set up this computer.";
+  "Prototato's tools aren't installed in this design workspace yet, so screens can't be checked or created. Ask Claude to set up this computer.";
