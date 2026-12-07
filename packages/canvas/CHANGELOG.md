@@ -1,5 +1,16 @@
 # @cogitato/canvas
 
+## 0.3.0
+
+### Minor Changes
+
+- cc3ffc6: Cogitato is now Prototato (ADR 018). The packages are `@prototato/*`, `npm create prototato` starts a design workspace, and the Claude Code plugin is `prototato@prototato`. Workspaces made with `@cogitato/*` aren't migrated: start a new one with `npm create prototato@latest`.
+
+### Patch Changes
+
+- Updated dependencies [cc3ffc6]
+  - @prototato/contract@0.3.0
+
 ## 0.2.0
 
 ### Minor Changes
