@@ -1,5 +1,12 @@
 # @cogitato/canvas
 
+## 0.4.0
+
+### Patch Changes
+
+- Updated dependencies [dd4147e]
+  - @prototato/contract@0.4.0
+
 ## 0.3.0
 
 ### Minor Changes
