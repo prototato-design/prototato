@@ -15,6 +15,7 @@ export const UI_CSS = `
 .kit-ui-chrome select { font: inherit; font-size: 12px; max-width: 200px; border-radius: 6px; border: 0; padding: 3px 4px; }
 .kit-ui-chrome a, .kit-ui-chrome button { color: #f9fafb; font-size: 12px; background: none; border: 0; cursor: pointer; text-decoration: underline; }
 .kit-ui-chrome-label { font-size: 11px; opacity: .7; }
+.kit-ui-banner { position: fixed; left: 12px; bottom: 12px; z-index: 2147483000; max-width: 360px; padding: 8px 12px; border: 1px solid #fcd34d; border-radius: 8px; background: #fef3c7; color: #78350f; font-size: 13px; line-height: 1.4; }
 .kit-ui-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
 .kit-ui-swatch { border: 1px solid #e5e7eb; border-radius: 8px; overflow: hidden; background: #fff; }
 .kit-ui-swatch-color { height: 56px; }

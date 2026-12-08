@@ -17,6 +17,7 @@ export const formatSchemas = {
   spec: "spec.schema.json",
   report: "report.schema.json",
   snapshots: "snapshots.schema.json",
+  preview: "preview.schema.json",
 } as const;
 
 export type FormatName = keyof typeof formatSchemas;
@@ -32,6 +33,7 @@ export const SCHEMA_VERSIONS = {
   spec: 1,
   report: 1,
   snapshots: 1,
+  preview: 1,
 } as const;
 
 export type VersionedFormat = keyof typeof SCHEMA_VERSIONS;

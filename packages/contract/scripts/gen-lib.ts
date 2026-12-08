@@ -17,6 +17,7 @@ export const rootSchemas = [
   "spec.schema.json",
   "report.schema.json",
   "snapshots.schema.json",
+  "preview.schema.json",
 ] as const;
 
 const banner = `/* eslint-disable */

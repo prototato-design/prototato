@@ -38,6 +38,15 @@ An empty branch or prototype part (after slugging) becomes `branch` or `prototyp
 - a path under `design/` or `kit/`, or the root `package.json`, `pnpm-lock.yaml` or `pnpm-workspace.yaml`, affects every prototype;
 - anything else (the README, `.claude/`, `.github/`) affects none.
 
+### Preview info — `__kit-data/preview.json` (hosted previews only)
+Never built into a prototype. The hosted platform's edge serves it when a branch didn't change a prototype and the preview shows the default branch's build instead:
+
+```json
+{ "schemaVersion": 1, "sameAs": "main" }
+```
+
+The runtime reads it outside frame mode and shows: "This prototype hasn't changed on this branch. You're seeing the version on main." With no file (404), or anything that isn't a valid file, nothing is shown. Schema: `preview.schema.json`.
+
 > **Source of truth:** the JSON Schemas in [`packages/contract/schema/`](../../packages/contract/schema/). The sketches below are illustrations; where they differ, the schema wins. Refinements made while writing the schemas are listed in [ADR 002](../decisions/002-schema-tooling.md).
 
 ---

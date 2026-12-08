@@ -69,6 +69,7 @@ export interface KitSchemas {
   spec: HandoffSpec;
   report: ValidationReport;
   snapshots: SnapshotManifest;
+  preview: PreviewInfo;
 }
 /**
  * design/contract/contract.json: metadata for a design contract. Its schemaVersion covers every file in the contract folder.
@@ -531,4 +532,15 @@ export interface SnapshotManifest {
   frames: {
     [k: string]: string | undefined;
   };
+}
+/**
+ * __kit-data/preview.json on a hosted preview. Never built: the hosted platform's edge serves it when it shows another branch's build because this prototype hasn't changed on this branch. Without it (404), the preview is this branch's own build.
+ */
+export interface PreviewInfo {
+  $schema?: string;
+  schemaVersion: SchemaVersion;
+  /**
+   * The branch whose build is shown, usually the default branch.
+   */
+  sameAs: string;
 }
