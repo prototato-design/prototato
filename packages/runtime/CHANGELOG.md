@@ -1,5 +1,17 @@
 # @cogitato/runtime
 
+## 0.4.0
+
+### Minor Changes
+
+- dd4147e: Hosted previews can say they're showing another branch's build: `__kit-data/preview.json` (a new format, `preview.schema.json`), and the runtime shows a "same as main" banner when it's there.
+
+### Patch Changes
+
+- Updated dependencies [dd4147e]
+  - @prototato/contract@0.4.0
+  - @prototato/canvas@0.4.0
+
 ## 0.3.0
 
 ### Minor Changes
